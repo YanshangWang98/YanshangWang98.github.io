@@ -1,28 +1,39 @@
 ---
-layout: homepage
+layout: home-modern
 ---
 
-<h1 id="about-me"></h1>
+<div class="hero-band"><section class="wrap hero" aria-labelledby="hero-title">
+  <img class="hero-photo" src="{{ site.avatar | relative_url }}" alt="Portrait of Yanshang Wang" width="240" height="240">
+  <div><p class="eyebrow">Social epidemiology · Health economics · Causal inference</p>
+    <h1 id="hero-title">Yanshang Wang</h1>
+    <p class="role">Research Fellow · <a href="{{ site.subaffiliation_link }}">Division of Psychiatry</a>, <a href="{{ site.affiliation_link }}">UCL</a></p>
+    <p class="lead">I study how social conditions, health policies and care systems shape mental and physical health across populations.</p>
+    <div class="hero-links"><a class="button primary" href="{{ '/publications.html' | relative_url }}">Explore publications</a><a class="button" href="{{ site.cv_link | relative_url }}">Download CV</a><a class="button" href="mailto:{{ site.email }}">Email me</a></div>
+    <div class="profile-links" aria-label="Academic profiles"><a href="{{ site.google_scholar }}">Google Scholar</a><a href="{{ site.orcid }}">ORCID</a><a href="{{ site.linkedin }}">LinkedIn</a><a href="{{ site.github_link }}">GitHub</a></div>
+  </div>
+</section></div>
 
-<h2 style="margin: 60px 0px 10px;">Short Bio</h2>
+<section class="wrap section about-grid" id="about">
+  <div><p class="kicker">About</p><h2>Research that connects evidence with care</h2>
+    <p>I am a research fellow at <a href="{{ site.affiliation_link }}">UCL</a>, focusing on causal inference and social epidemiology. My work spans population health, health policy evaluation and integrated care for people with complex needs.</p>
+    <p>I use longitudinal studies, cross-country comparisons and experimental designs to understand health inequalities and improve health services.</p>
+  </div>
+  <aside class="focus" aria-label="Research focus"><h3>Current focus</h3><ul><li>Health inequalities and multimorbidity</li><li>Mental health across the life course</li><li>Health service use and integrated care</li><li>Causal evaluation of health policy</li></ul></aside>
+</section>
 
-I am a research fellow at [UCL](https://www.ucl.ac.uk/), focusing on causal inference and social epidemiology.
+<section class="section tint" id="research"><div class="wrap"><p class="kicker">Research</p><h2>Areas of interest</h2>
+  <div class="research-grid">
+    <article><span class="rule"></span><h3>Social epidemiology</h3><p>Understanding how social and economic conditions influence health across countries and cohorts.</p></article>
+    <article><span class="rule"></span><h3>Health economics</h3><p>Evaluating policies, care models and the costs and outcomes of health interventions.</p></article>
+    <article><span class="rule"></span><h3>Implementation science</h3><p>Studying how evidence-based care can be delivered effectively in real health systems.</p></article>
+  </div>
+</div></section>
 
-<!--
-I am currently a Ph.D. student at [Peking University](https://www.pku.edu.cn/), working under the mentorship of Prof. [Ping He](https://www.cchds.pku.edu.cn/info/1014/1047.htm). And, I am a visiting PhD student at [Imperial College London](https://www.imperial.ac.uk/school-public-health/primary-care-and-public-health/), working with [Dr.Benedict Hayhoe](https://profiles.imperial.ac.uk/b.hayhoe), and working in [Innovation and Evaluation Theme at the NIHR Applied Research Collaboration Northwest London (NIHR ARC NWL)](https://www.arc-nwl.nihr.ac.uk/research/innovation-and-evaluation). In addition, I am working with [Prof.Till Bärnighausen](https://www.klinikum.uni-heidelberg.de/heidelberger-institut-fuer-global-health/directorate/members/baernighausen-till/) as a research assistant, who is the director of [Heidelberg Institute of Global Health](https://www.klinikum.uni-heidelberg.de/heidelberger-institut-fuer-global-health/).
-My biography is [here](./biography.html).
--->
-<!-- <strong style="color:#e74d3c; font-weight:600"><strong style="color:#e74d3c; font-weight:600">I am actively looking for a Post-doc opportunity and research collaborators. If you have any positions or are interested, please send me an email. </strong></strong>-->
+<section class="wrap section" id="selected-publications"><div class="heading"><div><p class="kicker">Publications</p><h2>Recent publications</h2></div><a class="text-link" href="{{ '/publications.html' | relative_url }}">View all publications</a></div>
+  <div class="recent">{% for paper in site.data.publications.main limit:3 %}<article class="paper"><div class="paper-meta"><span>{{ paper.year }}</span><span>{{ paper.conference }}</span></div><h3><a href="{{ paper.page }}" rel="noopener" target="_blank">{{ paper.title }}</a></h3><p class="paper-authors">{{ paper.authors }}</p></article>{% endfor %}</div>
+  <p class="note">Publication records on this site are added after review.</p>
+</section>
 
-## Research Interest
-
-- **Epidemiology:** social epidemiology, cohort study.
-- **Health Economics:** health policy evaluation, causal inference, health inequalities
-- **Implementation Science:** health service research, randomized control trial.
-- **Health Economics Evaluation:** trial-based CEA.
-- **Global Health:** cross countries survey dataset.
-- **Multimorbidity:** mental-physical-cognitive disorder.
-
-{% include_relative _includes/news.md %}
-
-{% include_relative _includes/contact.md %}
+<section class="section tint" id="contact"><div class="wrap contact-grid"><div><p class="kicker">Contact</p><h2>Let's connect</h2><p>Division of Psychiatry, Faculty of Brain Sciences, UCL<br>London, United Kingdom</p><a class="text-link" href="mailto:{{ site.email }}">{{ site.email }}</a>{% if site.email2 %}<br><a class="text-link" href="mailto:{{ site.email2 }}">{{ site.email2 }}</a>{% endif %}</div>
+  <div class="wechat"><h3>HEpi Lab on WeChat</h3><p>Scan the QR code to follow the account.</p><details><summary>Show QR code</summary><img src="{{ site.wechat_qr | relative_url }}" alt="QR code for HEpi Lab on WeChat" width="320" height="108"></details></div>
+</div></section>
