@@ -19,7 +19,7 @@
       <a class="nav-cv" href="{{ site.cv_link | relative_url }}">CV</a>
     </nav>
   </div></header>
-  <main id="main"{% unless page.url == '/' %} class="interior wrap"{% endunless %}>{{ content }}</main>
+  <main id="main"{% unless page.path == 'index.md' %} class="interior wrap"{% endunless %}>{{ content }}</main>
   <footer><div class="wrap footer-row"><span>© {{ 'now' | date: '%Y' }} Yanshang Wang</span><a href="mailto:{{ site.email }}">{{ site.email }}</a></div></footer>
 </body>
 </html>
