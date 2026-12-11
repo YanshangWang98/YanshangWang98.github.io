@@ -36,6 +36,7 @@ layout: home-modern
 </div></section>
 
 <section class="wrap section" id="selected-publications"><div class="heading"><div><p class="kicker">Publications</p><h2>Recent publications</h2></div><a class="text-link" href="{{ '/publications.html' | relative_url }}?v={{ site.time | date: '%Y%m%d%H%M' }}">View all publications</a></div>
+  <p class="publication-summary">As a first or corresponding author, I have published in journals including <em>Nature Communications</em>, <em>PLOS Medicine</em>, <em>Diabetes Care</em>, <em>International Journal of Epidemiology</em>, <em>American Journal of Epidemiology</em>, and <em>BMC Medicine</em>. My publications span mental health, multimorbidity, and healthcare services.</p>
   <div class="recent">{% for paper in site.data.publications.main limit:3 %}<article class="paper"><div class="paper-meta"><span>{{ paper.year }}</span><span>{{ paper.conference }}</span></div><h3><a href="{{ paper.page }}" rel="noopener" target="_blank">{{ paper.title }}</a></h3><p class="paper-authors">{{ paper.authors }}</p></article>{% endfor %}</div>
   <p class="note">Publication records on this site are added after review.</p>
 </section>
