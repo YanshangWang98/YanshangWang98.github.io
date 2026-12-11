@@ -22,9 +22,10 @@ layout: home-modern
   <aside class="focus" aria-label="Research focus"><h3>Current focus</h3><ul><li>Aging and healthcare services</li><li>Mental health across the life course</li></ul></aside>
 </section>
 
-<section class="section tint" id="education"><div class="wrap"><p class="kicker">Education</p><h2>Academic background</h2>
+<section class="section tint" id="education"><div class="wrap"><p class="kicker">Education</p><h2>Education and research training</h2>
   <div class="education-grid">
     <article><span class="education-years">2020–2025</span><h3>Ph.D.</h3><p>Peking University · China Center for Health Development Studies</p></article>
+    <article><span class="education-years">Apr 2024–Apr 2025</span><h3>Visiting Researcher</h3><p>Imperial College London · School of Public Health</p></article>
     <article><span class="education-years">2016–2020</span><h3>B.A.</h3><p>Tianjin Medical University · School of Public Health</p></article>
   </div>
 </div></section>
