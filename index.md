@@ -17,9 +17,9 @@ layout: home-modern
   <div><p class="kicker">About</p><h2>Research that connects evidence with care</h2>
     <p>My PhD at Peking University focused on health economics, econometrics and causal inference.</p>
     <p>At <a href="{{ site.affiliation_link }}">UCL</a>, my research now centres on epidemiology and large-scale real-world health data, including electronic health records and longitudinal cohorts.</p>
-    <p>In collaboration with the Heidelberg Institute of Global Health, I bring together data from multiple countries to study aging and its implications for healthcare needs, use and costs.</p>
+    <p>In collaboration with the Heidelberg Institute of Global Health, I bring together data from more than 30 countries to study aging and global health.</p>
   </div>
-  <aside class="focus" aria-label="Research focus"><h3>Current focus</h3><ul><li>Aging and healthcare services</li><li>Mental health across the life course</li></ul></aside>
+  <aside class="focus" aria-label="Research focus"><h3>Current focus</h3><ul><li>Causal inference and population health</li><li>Aging and healthcare services</li><li>Mental health and social epidemiology</li></ul></aside>
 </section>
 
 <section class="section tint" id="education"><div class="wrap"><p class="kicker">Education</p><h2>Education and research training</h2>
@@ -38,7 +38,7 @@ layout: home-modern
 </div></section>
 
 <section class="wrap section" id="selected-publications"><div class="heading"><div><p class="kicker">Publications</p><h2>Recent publications</h2></div><a class="text-link" href="{{ '/publications.html' | relative_url }}?v={{ site.time | date: '%Y%m%d%H%M' }}">View all publications</a></div>
-  <p class="publication-summary"><strong>As a first or corresponding author,</strong> I have published in journals including <em>Nature Communications</em>, <em>PLOS Medicine</em>, <em>Diabetes Care</em>, <em>International Journal of Epidemiology</em>, <em>American Journal of Epidemiology</em>, and <em>BMC Medicine</em>. My publications span mental health, multimorbidity, and healthcare services.</p>
+  <p class="publication-summary"><strong>As a first or corresponding author,</strong> I have published in journals including <em>Nature Communications</em>, <em>PLOS Medicine</em>, <em>Diabetes Care</em>, <em>International Journal of Epidemiology</em>, <em>American Journal of Epidemiology</em>, and <em>BMC Medicine</em>.</p>
   <div class="recent">{% for paper in site.data.publications.main limit:3 %}<article class="paper"><div class="paper-meta"><span>{{ paper.year }}</span><span>{{ paper.conference }}</span></div><h3><a href="{{ paper.page }}" rel="noopener" target="_blank">{{ paper.title }}</a></h3><p class="paper-authors">{{ paper.authors }}</p></article>{% endfor %}</div>
   <p class="note">Publication records on this site are added after review.</p>
 </section>
