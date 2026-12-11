@@ -15,8 +15,9 @@ layout: home-modern
 
 <section class="wrap section about-grid" id="about">
   <div><p class="kicker">About</p><h2>Research that connects evidence with care</h2>
-    <p>I am a Research Fellow at <a href="{{ site.affiliation_link }}">UCL</a> and completed my PhD at Peking University in 2025, where I trained in health economics and econometrics. My research brings together social epidemiology, causal inference and large-scale health data to study aging, mental health and healthcare use.</p>
-    <p>At UCL, I work with electronic health records and longitudinal cohorts, including CPRD, ALSPAC, Connected Bradford and All of Us. I also collaborate with researchers at the Heidelberg Institute of Global Health on cross-country studies of aging, healthcare needs and costs. My methods include difference-in-differences, event studies and instrumental variables.</p>
+    <p>My PhD at Peking University focused on health economics, econometrics and causal inference.</p>
+    <p>At <a href="{{ site.affiliation_link }}">UCL</a>, my research now centres on epidemiology and large-scale real-world health data, including electronic health records and longitudinal cohorts.</p>
+    <p>In collaboration with the Heidelberg Institute of Global Health, I bring together data from multiple countries to study aging and its implications for healthcare needs, use and costs.</p>
   </div>
   <aside class="focus" aria-label="Research focus"><h3>Current focus</h3><ul><li>Aging and healthcare services</li><li>Mental health across the life course</li></ul></aside>
 </section>
