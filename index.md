@@ -7,7 +7,7 @@ layout: home-modern
   <div><p class="eyebrow">Social epidemiology · Health economics · Causal inference</p>
     <h1 id="hero-title">Yanshang Wang</h1>
     <p class="role">Research Fellow · <a href="{{ site.subaffiliation_link }}">Faculty of Brain Sciences</a>, <a href="{{ site.affiliation_link }}">UCL</a></p>
-    <p class="lead">I study how social conditions, health policies and care systems shape mental and physical health across populations.</p>
+    <p class="lead">I combine epidemiology and econometrics to study aging, mental health and healthcare use with large-scale health data.</p>
     <div class="hero-links"><a class="button primary" href="{{ '/publications.html' | relative_url }}?v={{ site.time | date: '%Y%m%d%H%M' }}">Explore publications</a><a class="button" href="{{ site.cv_link | relative_url }}">Download CV</a><a class="button" href="mailto:{{ site.email }}">Email me</a></div>
     <div class="profile-links" aria-label="Academic profiles"><a href="{{ site.google_scholar }}">Google Scholar</a><a href="{{ site.orcid }}">ORCID</a><a href="{{ site.linkedin }}">LinkedIn</a><a href="{{ site.github_link }}">GitHub</a></div>
   </div>
@@ -15,8 +15,8 @@ layout: home-modern
 
 <section class="wrap section about-grid" id="about">
   <div><p class="kicker">About</p><h2>Research that connects evidence with care</h2>
-    <p>I am a research fellow at <a href="{{ site.affiliation_link }}">UCL</a>, focusing on causal inference and social epidemiology. My work spans population health, health policy evaluation and integrated care for people with complex needs.</p>
-    <p>I use longitudinal studies, cross-country comparisons and experimental designs to understand health inequalities and improve health services.</p>
+    <p>I am a Research Fellow at <a href="{{ site.affiliation_link }}">UCL</a> and completed my PhD at Peking University in 2025, where I trained in health economics and econometrics. My research brings together social epidemiology, causal inference and large-scale health data to study aging, mental health and healthcare use.</p>
+    <p>At UCL, I work with electronic health records and longitudinal cohorts, including CPRD, ALSPAC, Connected Bradford and All of Us. I also collaborate with researchers at the Heidelberg Institute of Global Health on cross-country studies of aging, healthcare needs and costs. My methods include difference-in-differences, event studies and instrumental variables.</p>
   </div>
   <aside class="focus" aria-label="Research focus"><h3>Current focus</h3><ul><li>Aging and healthcare services</li><li>Mental health across the life course</li></ul></aside>
 </section>
@@ -30,8 +30,8 @@ layout: home-modern
 
 <section class="section" id="research"><div class="wrap"><p class="kicker">Research</p><h2>Areas of interest</h2>
   <div class="research-grid">
-    <article><span class="rule"></span><h3>Social epidemiology</h3><p>Understanding how social and economic conditions influence health across countries and cohorts.</p></article>
-    <article><span class="rule"></span><h3>Health economics</h3><p>Applying econometric methods and causal inference to evaluate health policies, care models, and intervention costs and outcomes.</p></article>
+    <article><span class="rule"></span><h3>Social epidemiology</h3><p>Using electronic health records and longitudinal cohorts to understand mental health, aging and healthcare use across populations.</p></article>
+    <article><span class="rule"></span><h3>Health economics</h3><p>Applying econometrics and causal inference to evaluate health policies and the health and cost consequences of care.</p></article>
   </div>
 </div></section>
 
