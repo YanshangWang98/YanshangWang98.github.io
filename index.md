@@ -24,8 +24,7 @@ layout: home-modern
 <section class="section tint" id="research"><div class="wrap"><p class="kicker">Research</p><h2>Areas of interest</h2>
   <div class="research-grid">
     <article><span class="rule"></span><h3>Social epidemiology</h3><p>Understanding how social and economic conditions influence health across countries and cohorts.</p></article>
-    <article><span class="rule"></span><h3>Health economics</h3><p>Evaluating policies, care models and the costs and outcomes of health interventions.</p></article>
-    <article><span class="rule"></span><h3>Implementation science</h3><p>Studying how evidence-based care can be delivered effectively in real health systems.</p></article>
+    <article><span class="rule"></span><h3>Health economics</h3><p>Applying econometric methods and causal inference to evaluate health policies, care models, and intervention costs and outcomes.</p></article>
   </div>
 </div></section>
 
