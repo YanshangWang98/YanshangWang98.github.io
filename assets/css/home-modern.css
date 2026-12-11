@@ -31,9 +31,9 @@
 .publication-authors{color:var(--muted)}
 @media(max-width:760px){.interior{padding-top:36px;padding-bottom:56px}.publication-card{padding:20px}.publication-title{font-size:1.3rem}}
 
-.education-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.education-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
 .education-grid article{background:white;border:1px solid var(--line);border-radius:14px;padding:26px 28px}
 .education-years{display:block;color:var(--accent);font-size:.88rem;font-weight:700;margin-bottom:8px}
 .education-grid h3{margin:0 0 6px}
 .education-grid p{margin:0}
-@media(max-width:760px){.education-grid{grid-template-columns:1fr}}
+@media(max-width:980px){.education-grid{grid-template-columns:1fr}}
