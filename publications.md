@@ -1,5 +1,5 @@
 ---
-layout: normal
+layout: home-modern
 ---
 
 {% include_relative _includes/publications.md %}
