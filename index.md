@@ -8,7 +8,7 @@ layout: home-modern
     <h1 id="hero-title">Yanshang Wang</h1>
     <p class="role">Research Fellow · <a href="{{ site.subaffiliation_link }}">Division of Psychiatry</a>, <a href="{{ site.affiliation_link }}">UCL</a></p>
     <p class="lead">I study how social conditions, health policies and care systems shape mental and physical health across populations.</p>
-    <div class="hero-links"><a class="button primary" href="{{ '/publications.html' | relative_url }}">Explore publications</a><a class="button" href="{{ site.cv_link | relative_url }}">Download CV</a><a class="button" href="mailto:{{ site.email }}">Email me</a></div>
+    <div class="hero-links"><a class="button primary" href="{{ '/publications.html' | relative_url }}?v={{ site.time | date: '%Y%m%d%H%M' }}">Explore publications</a><a class="button" href="{{ site.cv_link | relative_url }}">Download CV</a><a class="button" href="mailto:{{ site.email }}">Email me</a></div>
     <div class="profile-links" aria-label="Academic profiles"><a href="{{ site.google_scholar }}">Google Scholar</a><a href="{{ site.orcid }}">ORCID</a><a href="{{ site.linkedin }}">LinkedIn</a><a href="{{ site.github_link }}">GitHub</a></div>
   </div>
 </section></div>
@@ -28,7 +28,7 @@ layout: home-modern
   </div>
 </div></section>
 
-<section class="wrap section" id="selected-publications"><div class="heading"><div><p class="kicker">Publications</p><h2>Recent publications</h2></div><a class="text-link" href="{{ '/publications.html' | relative_url }}">View all publications</a></div>
+<section class="wrap section" id="selected-publications"><div class="heading"><div><p class="kicker">Publications</p><h2>Recent publications</h2></div><a class="text-link" href="{{ '/publications.html' | relative_url }}?v={{ site.time | date: '%Y%m%d%H%M' }}">View all publications</a></div>
   <div class="recent">{% for paper in site.data.publications.main limit:3 %}<article class="paper"><div class="paper-meta"><span>{{ paper.year }}</span><span>{{ paper.conference }}</span></div><h3><a href="{{ paper.page }}" rel="noopener" target="_blank">{{ paper.title }}</a></h3><p class="paper-authors">{{ paper.authors }}</p></article>{% endfor %}</div>
   <p class="note">Publication records on this site are added after review.</p>
 </section>
