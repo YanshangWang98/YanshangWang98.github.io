@@ -18,7 +18,7 @@ layout: home-modern
     <p>I am a research fellow at <a href="{{ site.affiliation_link }}">UCL</a>, focusing on causal inference and social epidemiology. My work spans population health, health policy evaluation and integrated care for people with complex needs.</p>
     <p>I use longitudinal studies, cross-country comparisons and experimental designs to understand health inequalities and improve health services.</p>
   </div>
-  <aside class="focus" aria-label="Research focus"><h3>Current focus</h3><ul><li>Health inequalities and multimorbidity</li><li>Mental health across the life course</li><li>Health service use and integrated care</li><li>Causal evaluation of health policy</li></ul></aside>
+  <aside class="focus" aria-label="Research focus"><h3>Current focus</h3><ul><li>Aging and healthcare services</li><li>Mental health across the life course</li></ul></aside>
 </section>
 
 <section class="section tint" id="education"><div class="wrap"><p class="kicker">Education</p><h2>Academic background</h2>
