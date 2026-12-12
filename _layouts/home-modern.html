@@ -12,13 +12,32 @@
 <body>
   <a class="skip" href="#main">Skip to content</a>
   <header class="topbar"><div class="wrap nav-row">
-    <a class="brand" href="{{ '/' | relative_url }}">Yanshang Wang<span>.</span></a>
-    <nav aria-label="Main navigation">
+    <a class="brand" href="{{ '/' | relative_url }}"><svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="18" fill="currentColor"/><path d="M5 16c9 4 13-11 25-5M5 21c9 4 13-11 25-5M6 26c9 4 13-11 25-5" fill="none" stroke="white" stroke-width="1.6" stroke-linecap="round"/></svg>Yanshang Wang</a>
+    <button class="menu-toggle" hidden aria-controls="main-nav" aria-expanded="false">Menu <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h18M3 17h18"/></svg></button>
+    <nav id="main-nav" aria-label="Main navigation">
       <a href="{{ '/' | relative_url }}#about">About</a><a href="{{ '/' | relative_url }}#education">Education</a><a href="{{ '/' | relative_url }}#research">Research</a><a href="{{ '/publications.html' | relative_url }}?v={{ site.time | date: '%Y%m%d%H%M' }}">Publications</a>
       <a href="{{ '/projects.html' | relative_url }}">Projects</a><a href="{{ '/some_resources.html' | relative_url }}">Resources</a>
-      <a class="nav-cv" href="{{ site.cv_link | relative_url }}">CV</a>
+      <a class="nav-cv" href="{{ site.cv_link | relative_url }}">CV <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg></a>
     </nav>
   </div></header>
+  <script>
+    const toggle = document.querySelector('.menu-toggle');
+    const navigation = document.getElementById('main-nav');
+    toggle.hidden = false;
+    function setMenu(open) {
+      toggle.setAttribute('aria-expanded', String(open));
+    }
+    toggle.addEventListener('click', () => setMenu(toggle.getAttribute('aria-expanded') !== 'true'));
+    document.addEventListener('click', event => {
+      if (!toggle.contains(event.target)) setMenu(false);
+    });
+    document.addEventListener('keydown', event => {
+      if (event.key === 'Escape' && toggle.getAttribute('aria-expanded') === 'true') {
+        setMenu(false);
+        toggle.focus();
+      }
+    });
+  </script>
   <main id="main"{% unless page.path == 'index.md' %} class="interior wrap"{% endunless %}>{{ content }}</main>
   <footer><div class="wrap footer-row"><span>© {{ 'now' | date: '%Y' }} Yanshang Wang</span><a href="mailto:{{ site.email }}">{{ site.email }}</a></div></footer>
 </body>
