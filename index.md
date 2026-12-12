@@ -57,11 +57,19 @@ layout: home-modern
 <section class="wrap section about-grid" id="about">
   <div><p class="kicker">About</p><h2>From health economics to population health</h2>
     <p>My PhD at <a href="https://www.pku.edu.cn/" target="_blank" rel="noopener"><img class="institution-icon" src="https://www.pku.edu.cn/pku_logo_red.png" width="24" height="24" referrerpolicy="no-referrer" alt="" loading="lazy" onerror="this.remove()">Peking University</a> focused on health economics, econometrics and causal inference.</p>
-    <p>At <a href="{{ site.affiliation_link }}"><img class="institution-icon" src="https://www.ucl.ac.uk/favicon.ico" width="24" height="24" referrerpolicy="no-referrer" alt="" loading="lazy" onerror="this.remove()">UCL</a>, my research now centres on epidemiology and large-scale real-world health data, including electronic health records and longitudinal cohorts.</p>
+    <p>At <a href="{{ site.affiliation_link }}"><img class="institution-icon" src="https://upload.wikimedia.org/wikipedia/en/c/c2/UCL_Logo%2C_plain_background.svg" width="24" height="24" referrerpolicy="no-referrer" alt="" loading="lazy" onerror="this.remove()">UCL</a>, my research now centres on epidemiology and large-scale real-world health data, including electronic health records and longitudinal cohorts.</p>
     <p>In collaboration with the <a href="https://www.klinikum.uni-heidelberg.de/heidelberger-institut-fuer-global-health" target="_blank" rel="noopener"><img class="institution-icon" src="https://www.klinikum.uni-heidelberg.de/_assets/c7b4bcee798be8f9b94acea03fdf0dc6/Favicons/favicon.svg" width="24" height="24" referrerpolicy="no-referrer" alt="" loading="lazy" onerror="this.remove()">Heidelberg Institute of Global Health</a>, I bring together data from more than 30 countries to study aging and global health.</p>
   </div>
   <aside class="focus" aria-label="Research focus"><h3>Current focus</h3><ul><li><svg class="topic-icon" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="5" cy="16" r="3"/><circle cx="19" cy="16" r="3"/><circle cx="12" cy="5" r="3"/><path d="m7 13 3-5m4 0 3 5M8 16h8"/></svg>Causal inference and population health</li><li><svg class="topic-icon" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><path d="M12 6v6l4 2"/></svg>Aging and healthcare services</li><li><svg class="topic-icon" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12h5l3-8 4 16 3-8h5"/></svg>Mental health and social epidemiology</li></ul></aside>
 </section>
+
+<section class="section tint" id="education"><div class="wrap"><p class="kicker">Education</p><h2>Education and research training</h2>
+  <div class="education-grid">
+    <article><span class="education-years">2020–2025</span><h3>Ph.D.</h3><p><strong><a href="https://www.pku.edu.cn/" target="_blank" rel="noopener"><img class="institution-icon" src="https://www.pku.edu.cn/pku_logo_red.png" width="24" height="24" referrerpolicy="no-referrer" alt="" loading="lazy" onerror="this.remove()">Peking University</a></strong> <a href="https://www.cchds.pku.edu.cn/english/" target="_blank" rel="noopener">China Center for Health Development Studies</a></p></article>
+    <article><span class="education-years">Apr 2024–Apr 2025</span><h3>Visiting Researcher</h3><p><strong><a href="https://www.imperial.ac.uk/" target="_blank" rel="noopener"><img class="institution-icon" src="https://upload.wikimedia.org/wikipedia/commons/0/06/Imperial_College_London_new_logo.png" width="24" height="24" referrerpolicy="no-referrer" alt="" loading="lazy" onerror="this.remove()">Imperial College London</a></strong> <a href="https://www.imperial.ac.uk/school-public-health/" target="_blank" rel="noopener">School of Public Health</a></p></article>
+    <article><span class="education-years">2016–2020</span><h3>B.A.</h3><p><strong><a href="https://www.tmu.edu.cn/" target="_blank" rel="noopener"><img class="institution-icon" src="https://upload.wikimedia.org/wikipedia/en/e/e4/Tianjin_Medical_University_logo.png" width="24" height="24" referrerpolicy="no-referrer" alt="" loading="lazy" onerror="this.remove()">Tianjin Medical University</a></strong> School of Public Health</p></article>
+  </div>
+</div></section>
 
 <section class="wrap section" id="selected-publications"><div class="heading"><div><p class="kicker">Publications</p><h2>Selected publications</h2></div><a class="text-link" href="{{ '/publications.html' | relative_url }}?v={{ site.time | date: '%Y%m%d%H%M' }}">View all publications <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></div>
   <p class="publication-summary"><strong>As a first or corresponding author,</strong> I have published in journals including <em>Nature Communications</em>, <em>PLOS Medicine</em>, <em>Diabetes Care</em>, <em>International Journal of Epidemiology</em>, <em>American Journal of Epidemiology</em>, and <em>BMC Medicine</em>.</p>
@@ -91,10 +99,11 @@ layout: home-modern
   <p class="kicker">Data &amp; methods</p>
   <h2>Research expertise</h2>
   <h3>Data I work with</h3>
+  <p class="cohort-note">In one study, we harmonized data from <strong>17 aging studies across 44 countries</strong> (1999–2022) to study biobehavioral aging in adults aged 50 and older.</p>
   <div class="atlas" role="group" aria-label="Explore research data by region">
     <div class="atlas-map" aria-hidden="true"></div>
-    {% assign regions = "US|UK|Europe|China" | split: "|" %}
-    {% assign names = "United States|United Kingdom|Europe &amp; Israel|China" | split: "|" %}
+    {% assign regions = "US|UK|Europe|Asia|India|LatAm|Africa" | split: "|" %}
+    {% assign names = "United States|United Kingdom|Europe &amp; Israel|East &amp; Southeast Asia|India|Latin America|South Africa" | split: "|" %}
     {% for region in regions %}
     {% assign regional = site.data.research_sources | where: "region", region %}
     <details class="place place-{{ region | downcase }}" name="atlas-region">
@@ -113,7 +122,7 @@ layout: home-modern
               {% endif %}
             </svg>
           </span>
-          <span><b>{{ source.name }}</b><small>{{ source.description }}</small></span>
+          <span><b>{{ source.name | escape }}</b><small>{{ source.description | escape }}</small></span>
           <span aria-hidden="true">↗</span>
         </a>
         {% endfor %}
@@ -140,7 +149,7 @@ layout: home-modern
         });
         place.addEventListener('pointerleave', e => {
           if (e.pointerType === 'mouse') timer = setTimeout(() => {
-            if (!place.querySelector(':focus-visible') && !(atlas.clientWidth <= 540 && atlas.matches(':hover'))) place.open = false;
+            if (!place.querySelector(':focus-visible') && !(atlas.clientWidth <= 760 && atlas.matches(':hover'))) place.open = false;
           }, 200);
         });
         pin.addEventListener('focus', () => {
@@ -161,7 +170,7 @@ layout: home-modern
         });
       }
       atlas.addEventListener('pointerleave', e => {
-        if (e.pointerType === 'mouse' && atlas.clientWidth <= 540 && !atlas.querySelector(':focus-visible')) show(null);
+        if (e.pointerType === 'mouse' && atlas.clientWidth <= 760 && !atlas.querySelector(':focus-visible')) show(null);
       });
       document.addEventListener('pointerdown', e => {
         if (!e.target.closest('.place')) show(null);
@@ -174,14 +183,6 @@ layout: home-modern
     <div><h4>Epidemiology</h4><p>I analyze longitudinal cohorts and electronic health records, harmonize data across countries and evaluate interventions in cluster-randomized trials.</p></div>
   </div>
 </section>
-
-<section class="section tint" id="education"><div class="wrap"><p class="kicker">Education</p><h2>Education and research training</h2>
-  <div class="education-grid">
-    <article><span class="education-years">2020–2025</span><h3>Ph.D.</h3><p><strong><a href="https://www.pku.edu.cn/" target="_blank" rel="noopener"><img class="institution-icon" src="https://www.pku.edu.cn/pku_logo_red.png" width="24" height="24" referrerpolicy="no-referrer" alt="" loading="lazy" onerror="this.remove()">Peking University</a></strong> <a href="https://www.cchds.pku.edu.cn/english/" target="_blank" rel="noopener">China Center for Health Development Studies</a></p></article>
-    <article><span class="education-years">Apr 2024–Apr 2025</span><h3>Visiting Researcher</h3><p><strong><a href="https://www.imperial.ac.uk/" target="_blank" rel="noopener"><img class="institution-icon" src="https://www.imperial.ac.uk/assets/website/images/favicon/favicon.svg" width="24" height="24" referrerpolicy="no-referrer" alt="" loading="lazy" onerror="this.remove()">Imperial College London</a></strong> <a href="https://www.imperial.ac.uk/school-public-health/" target="_blank" rel="noopener">School of Public Health</a></p></article>
-    <article><span class="education-years">2016–2020</span><h3>B.A.</h3><p><strong><a href="https://www.tmu.edu.cn/" target="_blank" rel="noopener"><img class="institution-icon" src="https://www.tmu.edu.cn/favicon.ico" width="24" height="24" referrerpolicy="no-referrer" alt="" loading="lazy" onerror="this.remove()">Tianjin Medical University</a></strong> School of Public Health</p></article>
-  </div>
-</div></section>
 
 <section class="wrap section activities" id="activities">
   <p class="kicker">Academic activities</p>
