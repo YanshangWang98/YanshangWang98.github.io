@@ -46,7 +46,7 @@ layout: home-modern
     </div>
   </div>
   <div class="hero-copy"><p class="eyebrow"><span>Social epidemiology</span> · <span>Health economics</span><span class="topic-break"> · </span><span>Causal inference</span></p>
-    <h1 id="hero-title">Yanshang Wang</h1>
+    <h1 id="hero-title">Yanshang Wang <span lang="zh-Hans" class="cn-name">王延赏</span></h1>
     <p class="role">Research Fellow<span class="role-break"> · </span><a href="{{ site.subaffiliation_link }}">Faculty of Brain Sciences</a>, <a href="{{ site.affiliation_link }}">UCL</a></p>
     <p class="lead">I combine epidemiology and econometrics to study aging, mental health and healthcare use with large-scale health data.</p>
     <div class="hero-links"><a class="button primary" href="{{ '/publications.html' | relative_url }}?v={{ site.time | date: '%Y%m%d%H%M' }}">Explore publications <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a><a class="button" href="{{ site.cv_link | relative_url }}"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg> Download CV</a><a class="email-link" href="mailto:{{ site.email }}"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="5" width="19" height="14" rx="2"/><path d="m3 6 9 7 9-7"/></svg> Email me</a></div>
@@ -63,6 +63,65 @@ layout: home-modern
   <aside class="focus" aria-label="Research focus"><h3>Current focus</h3><ul><li><svg class="topic-icon" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="5" cy="16" r="3"/><circle cx="19" cy="16" r="3"/><circle cx="12" cy="5" r="3"/><path d="m7 13 3-5m4 0 3 5M8 16h8"/></svg>Causal inference and population health</li><li><svg class="topic-icon" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><path d="M12 6v6l4 2"/></svg>Aging and healthcare services</li><li><svg class="topic-icon" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12h5l3-8 4 16 3-8h5"/></svg>Mental health and social epidemiology</li></ul></aside>
 </section>
 
+<section class="section vision" id="research">
+  <div class="wrap">
+    <p class="kicker">Research vision</p>
+    <h2>What changes health as people age, and where can care make a difference?</h2>
+    <p class="vision-copy">I combine econometrics and epidemiology to distinguish the effects of policies and care from the differences between people who receive them. Comparing populations across countries helps me ask who benefits and who is left out.</p>
+    <div class="questions">
+      <article><span>01 / Population health</span><h3>Does more schooling improve mental health?</h3><p>I use changes in education policy to study how access to college affects mental health later in life.</p></article>
+      <article><span>02 / Aging</span><h3>When does the need for care go unmet?</h3><p>I compare how older adults with multiple conditions use services across countries and income groups.</p></article>
+      <article><span>03 / Integrated care</span><h3>What happens when care is coordinated?</h3><p>I study how treating diabetes and depression together affects patients’ health, use of services and costs.</p></article>
+    </div>
+    <a class="text-link" href="{{ '/projects.html' | relative_url }}">Explore research projects <span aria-hidden="true">→</span></a>
+  </div>
+</section>
+
+<section class="wrap section" id="selected-publications"><div class="heading"><div><p class="kicker">Publications</p><h2>Selected publications</h2></div><a class="text-link" href="{{ '/publications.html' | relative_url }}?v={{ site.time | date: '%Y%m%d%H%M' }}">View all publications <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></div>
+  <p class="publication-summary"><strong>As a first or corresponding author,</strong> I have published in journals including <em>Nature Communications</em>, <em>PLOS Medicine</em>, <em>Diabetes Care</em>, <em>International Journal of Epidemiology</em>, <em>American Journal of Epidemiology</em>, and <em>BMC Medicine</em>.</p>
+  <div class="selected-grid">
+    {% for feature in site.data.selected %}
+    {% assign paper = site.data.publications.main | where: "page", feature.page | first %}
+    {% if paper and paper.notes == "Published" %}
+    <article class="study">
+      <svg viewBox="0 0 80 64" width="80" height="64" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{ feature.icon }}"/></svg>
+      <div>
+        <p class="study-meta">{{ paper.conference | escape }} · {{ paper.year }}</p>
+        <h3><a href="{{ paper.page | escape }}" title="{{ paper.title | escape }}" target="_blank" rel="noopener">{{ feature.title | escape }}<svg class="external" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></h3>
+        <p>{{ feature.finding | escape }}</p>
+      </div>
+    </article>
+    {% endif %}
+    {% endfor %}
+  </div>
+</section>
+
+<section class="wrap section experience" id="expertise">
+  <p class="kicker">Data &amp; methods</p>
+  <h2>Research expertise</h2>
+  <div class="expertise-grid">
+    <div>
+      <h3>Data I work with</h3>
+      <dl class="data-list">
+        <div><dt>CPRD</dt><dd>UK primary care records</dd></div>
+        <div><dt>ALSPAC</dt><dd>UK birth cohort following families across generations</dd></div>
+        <div><dt>Connected Bradford</dt><dd>Linked health and administrative records in Bradford, UK</dd></div>
+        <div><dt>All of Us</dt><dd>US population health research program</dd></div>
+        <div><dt>CHARLS, ELSA, HRS, SHARE &amp; others</dt><dd>Harmonized aging cohorts across more than 30 countries</dd></div>
+      </dl>
+    </div>
+    <div>
+      <h3>Methods I use</h3>
+      <dl class="method-list">
+        <div><dt>Causal inference</dt><dd>Instrumental variables, regression discontinuity, difference-in-differences and event studies</dd></div>
+        <div><dt>Social epidemiology</dt><dd>Longitudinal cohort studies and analysis of electronic health records</dd></div>
+        <div><dt>Health economics</dt><dd>Economic evaluation of interventions, healthcare use and costs</dd></div>
+        <div><dt>Data analysis</dt><dd>Cross-country data harmonization and statistical analysis in R and Stata</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
 <section class="section tint" id="education"><div class="wrap"><p class="kicker">Education</p><h2>Education and research training</h2>
   <div class="education-grid">
     <article><span class="education-years">2020–2025</span><h3>Ph.D.</h3><p><strong>Peking University</strong> China Center for Health Development Studies</p></article>
@@ -71,17 +130,15 @@ layout: home-modern
   </div>
 </div></section>
 
-<section class="section" id="research"><div class="wrap"><p class="kicker">Research</p><h2>Areas of interest</h2>
-  <div class="research-grid">
-    <article><h3>Social epidemiology</h3><p>Using electronic health records and longitudinal cohorts to understand mental health, aging and healthcare use across populations.</p></article>
-    <article><h3>Health economics</h3><p>Applying econometrics and causal inference to evaluate health policies and the health and cost consequences of care.</p></article>
-  </div>
-</div></section>
-
-<section class="wrap section" id="selected-publications"><div class="heading"><div><p class="kicker">Publications</p><h2>Recent publications</h2></div><a class="text-link" href="{{ '/publications.html' | relative_url }}?v={{ site.time | date: '%Y%m%d%H%M' }}">View all publications <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></div>
-  <p class="publication-summary"><strong>As a first or corresponding author,</strong> I have published in journals including <em>Nature Communications</em>, <em>PLOS Medicine</em>, <em>Diabetes Care</em>, <em>International Journal of Epidemiology</em>, <em>American Journal of Epidemiology</em>, and <em>BMC Medicine</em>.</p>
-  <div class="recent">{% for paper in site.data.publications.main limit:3 %}<article class="paper"><div class="paper-meta"><span>{{ paper.year }}</span><span>{{ paper.conference }}</span></div><h3><a href="{{ paper.page }}" rel="noopener" target="_blank">{{ paper.title }}<svg class="external" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></h3><p class="paper-authors">{{ paper.authors }}</p></article>{% endfor %}</div>
-  <p class="note">Publication records on this site are added after review.</p>
+<section class="wrap section activities" id="activities">
+  <p class="kicker">Academic activities</p>
+  <h2>Selected presentations</h2>
+  <ul class="talks">
+    <li><time datetime="2026-07">Jul 2026</time><strong>International Association for Child and Adolescent Psychiatry and Allied Professions (IACAPAP)</strong><span>Poster</span></li>
+    <li><time datetime="2024-10">Oct 2024</time><strong>Workshop on Healthy Ageing and Adult Caregiving</strong><span>Oral presentation</span></li>
+    <li><time datetime="2024-06">Jun 2024</time><strong>European Health Economics Association</strong><span>Oral presentation</span></li>
+    <li><time datetime="2024-04">Apr 2024</time><strong>International Conference on Integrated Care</strong><span>Oral presentation</span></li>
+  </ul>
 </section>
 
 <section class="section tint" id="contact"><div class="wrap contact-grid"><div><p class="kicker">Contact</p><h2>Let's connect</h2><p>Faculty of Brain Sciences, UCL<br>London, United Kingdom</p><a class="text-link" href="mailto:{{ site.email }}">{{ site.email }}</a>{% if site.email2 %}<br><a class="text-link" href="mailto:{{ site.email2 }}">{{ site.email2 }}</a>{% endif %}</div>
