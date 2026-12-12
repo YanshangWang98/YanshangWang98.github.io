@@ -1,16 +1,19 @@
 - name: "CPRD"
+  logo: "https://www.hdruk.ac.uk/wp-content/uploads/2025/08/CPRD-logo-2.jpg"
   region: "UK"
   description: "Primary care records"
   url: "https://www.cprd.com/"
   kind: "Real-world data"
 
 - name: "Connected Bradford"
+  logo: "https://bradfordresearch.nhs.uk/wp-content/uploads/2024/03/Connected-Yorkshire.svg"
   region: "UK"
   description: "Linked health and administrative records"
   url: "https://bradfordresearch.nhs.uk/connected-wy/"
   kind: "Real-world data"
 
 - name: "ALSPAC"
+  logo: "https://www.bristol.ac.uk/media-library/sites/alspac/images/logos/co90s-logo-rgb.jpg"
   region: "UK"
   description: "Avon birth cohort"
   url: "https://www.bristol.ac.uk/alspac/"
@@ -38,6 +41,7 @@
   kind: "Cohort data"
 
 - name: "HRS"
+  logo: "https://static.wixstatic.com/media/f263cf_550ad87e79c34cfba1a2927a98687c0f~mv2.jpg/v1/fill/w_804%2Ch_385%2Cal_c%2Clg_1%2Cq_80/f263cf_550ad87e79c34cfba1a2927a98687c0f~mv2.jpg"
   region: "US"
   description: "Health and retirement in the US"
   url: "https://hrs.isr.umich.edu/"
