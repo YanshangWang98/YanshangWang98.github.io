@@ -171,8 +171,36 @@ nav a:hover,.profile-links a:hover,.study h4 a:hover { color:var(--accent) }
 .education-grid .institution-icon { flex:none; width:44px; height:44px; padding:3px; background:white; border:1px solid var(--line); border-radius:8px; margin:0 }
 .education-grid p>a:hover,.education-grid strong a:hover { color:var(--accent) }
 .map-panel small { display:block; margin-top:2px; color:var(--muted); font-size:.82rem }
-.methods { column-gap:2% }
-.methods p { margin-top:12px; font-size:1rem }
+/* Research methods */
+#methods { padding-bottom:0 }
+.method-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:24px; align-items:start }
+.method-track { --tone:#103f40; --trace:#8bdeca; border:1px solid var(--line); border-radius:18px; overflow:hidden }
+.method-track + .method-track { --tone:#203b58; --trace:#aed6f7 }
+.method-track header { display:flex; align-items:center; justify-content:space-between; gap:8px; background:var(--tone); padding:20px clamp(18px,2.2vw,30px); min-height:144px; color:var(--trace) }
+.method-track header p { font-size:.72rem; font-weight:700; letter-spacing:.13em; text-transform:uppercase }
+.method-track h3 { color:white; font-size:clamp(1.65rem,2.45vw,2rem); margin:8px 0 0 }
+.method-track svg { width:34%; max-width:170px; min-width:0; flex-shrink:1 }
+.method-track details { padding-inline:clamp(16px,2.2vw,30px) }
+.method-track details + details { border-top:1px solid var(--line) }
+.method-track details[open] { background:#f5f9f8 }
+.method-track + .method-track details[open] { background:#f5f8fb }
+.method-track summary { display:flex; align-items:center; justify-content:space-between; gap:10px; list-style:none; cursor:pointer; color:var(--tone); padding-block:17px; font-weight:600; line-height:1.35 }
+.method-track summary::-webkit-details-marker { display:none }
+.method-track summary::after { content:"+"; flex:none; font:400 1.3rem/1 Arial; text-align:center; width:25px; line-height:25px; border-radius:50%; background:#edf3f3 }
+.method-track summary:hover::after,.method-track details[open] summary::after { color:white; background:var(--tone) }
+.method-track details[open] summary::after { content:"−" }
+.method-track summary:focus-visible { outline-offset:-3px }
+.method-track details p { padding-bottom:20px; font-size:1rem; line-height:1.55 }
+.method-track details a { display:block; margin-top:12px; font-size:.91rem; font-weight:600 }
+@media(max-width:850px) {
+  .method-grid { grid-template-columns:1fr }
+  .method-track header { min-height:116px }
+  .method-track summary { font-size:1rem }
+}
+@media(max-width:370px) {
+  .method-track svg { width:23% }
+  .method-track h3 { font-size:1.4rem }
+}
 @container (max-width:900px) {
 
   .place summary { font-size:.83rem; padding:6px 8px; gap:5px }
