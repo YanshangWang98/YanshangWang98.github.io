@@ -71,6 +71,69 @@ layout: home-modern
   </div>
 </div></section>
 
+<section class="wrap section" id="methods" aria-labelledby="methods-title">
+  <p class="kicker">Research expertise</p>
+  <h2 id="methods-title">Methods I use</h2>
+  <div class="method-grid">
+    <article class="method-track">
+      <header>
+        <div><p>Causal inference</p><h3>Econometrics</h3></div>
+        <svg aria-hidden="true" viewBox="0 0 180 112" fill="none" stroke="currentColor" stroke-width="1.4">
+          <path opacity=".24" d="M8 24H172M8 48H172M8 72H172M8 96H172"/>
+          <path stroke-dasharray="4 5" d="M88 8V106M88 53L166 32" opacity=".7"/>
+          <path stroke-width="3" d="M10 74L88 53M88 86L166 65"/>
+          <path stroke="#f5c677" stroke-width="2" d="M88 53V86"/>
+          <g fill="#f5c677" stroke="none"><circle cx="88" cy="53" r="4"/><circle cx="88" cy="86" r="4"/></g>
+        </svg>
+      </header>
+      <details name="track-0" open>
+        <summary>Instrumental variables</summary>
+        <p>I used differences in how much college enrollment expanded across regions and cohorts in China to estimate the effect of college education on schizophrenia risk.<a href="https://www.sciencedirect.com/science/article/pii/S0920996424000343" target="_blank" rel="noopener">View study in <em>Schizophrenia Research</em> <span aria-hidden="true">↗</span></a></p>
+      </details>
+      <details name="track-0">
+        <summary>Regression discontinuity</summary>
+        <p>When eligibility changes at a cutoff, I compare people just above and below it to estimate the local effect of a policy.</p>
+      </details>
+      <details name="track-0">
+        <summary>Difference-in-differences</summary>
+        <p>I compare changes in health outcomes over time between groups with different levels of exposure to a policy or event.</p>
+      </details>
+      <details name="track-0">
+        <summary>Event studies</summary>
+        <p>I combined matching with an event study to trace changes in depressive symptoms before and after a spouse’s cancer diagnosis.<a href="https://doi.org/10.1093/ije/dyag209" target="_blank" rel="noopener">View study in <em>International Journal of Epidemiology</em> <span aria-hidden="true">↗</span></a></p>
+      </details>
+    </article>
+    <article class="method-track">
+      <header>
+        <div><p>Population health</p><h3>Epidemiology</h3></div>
+        <svg aria-hidden="true" viewBox="0 0 180 112" fill="none" stroke="currentColor" stroke-width="1.4">
+          <path opacity=".35" stroke-dasharray="3 5" d="M16 8V104M65 8V104M114 8V104M163 8V104"/>
+          <g ><polyline stroke-width="2" points="16,26 65,34 114,20 163,14"/><circle fill="currentColor" cx="16" cy="26" r="3"/><circle fill="currentColor" cx="65" cy="34" r="3"/><circle fill="currentColor" cx="114" cy="20" r="3"/><circle fill="currentColor" cx="163" cy="14" r="3"/></g>
+          <g style="color:#f5c677"><polyline stroke-width="2" points="16,51 65,46 114,53 163,37"/><circle fill="currentColor" cx="16" cy="51" r="3"/><circle fill="currentColor" cx="65" cy="46" r="3"/><circle fill="currentColor" cx="114" cy="53" r="3"/><circle fill="currentColor" cx="163" cy="37" r="3"/></g>
+          <g ><polyline stroke-width="2" points="16,66 65,77 114,72 163,85"/><circle fill="currentColor" cx="16" cy="66" r="3"/><circle fill="currentColor" cx="65" cy="77" r="3"/><circle fill="currentColor" cx="114" cy="72" r="3"/><circle fill="currentColor" cx="163" cy="85" r="3"/></g>
+          <g ><polyline stroke-width="2" points="16,94 65,86 114,92 163,65"/><circle fill="currentColor" cx="16" cy="94" r="3"/><circle fill="currentColor" cx="65" cy="86" r="3"/><circle fill="currentColor" cx="114" cy="92" r="3"/><circle fill="currentColor" cx="163" cy="65" r="3"/></g>
+        </svg>
+      </header>
+      <details name="track-1" open>
+        <summary>Longitudinal cohorts</summary>
+        <p>I used repeated surveys across 21 countries to examine how depressive symptoms changed before and after stroke onset.<a href="https://www.ahajournals.org/doi/full/10.1161/JAHA.124.038339" target="_blank" rel="noopener">View study in <em>Journal of the American Heart Association</em> <span aria-hidden="true">↗</span></a></p>
+      </details>
+      <details name="track-1">
+        <summary>Electronic health records</summary>
+        <p>I use primary care records to examine patterns in adolescent mental health around school examination periods.</p>
+      </details>
+      <details name="track-1">
+        <summary>Cross-country harmonization</summary>
+        <p>I align measures of health, insurance and service use across international cohorts so that comparisons reflect the same definitions.<a href="https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1005087" target="_blank" rel="noopener">View study in <em>PLOS Medicine</em> <span aria-hidden="true">↗</span></a></p>
+      </details>
+      <details name="track-1">
+        <summary>Cluster-randomized trials</summary>
+        <p>I evaluated integrated care for diabetes and depression in a trial that randomized community health centers rather than individual patients.<a href="https://diabetesjournals.org/care/article/doi/10.2337/dc24-1593/157603/Effect-of-Community-Based-Integrated-Care-for" target="_blank" rel="noopener">View study in <em>Diabetes Care</em> <span aria-hidden="true">↗</span></a></p>
+      </details>
+    </article>
+  </div>
+</section>
+
 <section class="wrap section" id="selected-publications"><div class="heading"><div><p class="kicker">Publications</p><h2>Selected publications</h2></div><a class="text-link" href="{{ '/publications.html' | relative_url }}?v={{ site.time | date: '%Y%m%d%H%M' }}">View all publications <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></div>
   <p class="publication-summary"><strong>As a first or corresponding author,</strong> I have published in journals including <em>Nature Communications</em>, <em>PLOS Medicine</em>, <em>Diabetes Care</em>, <em>International Journal of Epidemiology</em>, <em>American Journal of Epidemiology</em>, and <em>BMC Medicine</em>.</p>
   {% assign topics = "Health Economics|Social Epidemiology|Implementation Science" | split: "|" %}
@@ -96,9 +159,8 @@ layout: home-modern
 </section>
 
 <section class="wrap section experience" id="expertise">
-  <p class="kicker">Data &amp; methods</p>
-  <h2>Research expertise</h2>
-  <h3>Data I work with</h3>
+  <p class="kicker">Research data</p>
+  <h2>Data I work with</h2>
   <div class="atlas" role="group" aria-label="Explore research data by region">
     <div class="atlas-map" aria-hidden="true"></div>
     {% assign regions = "US|UK|Europe|Asia|India|LatAm|Africa" | split: "|" %}
@@ -176,11 +238,6 @@ layout: home-modern
       });
     })();
   </script>
-  <h3>Methods I use</h3>
-  <div class="expertise-grid methods">
-    <div><h4>Econometrics</h4><p>To estimate the effects of policies and interventions, I use instrumental variables, regression discontinuity, difference-in-differences and event studies.</p></div>
-    <div><h4>Epidemiology</h4><p>I analyze longitudinal cohorts and electronic health records, harmonize data across countries and evaluate interventions in cluster-randomized trials.</p></div>
-  </div>
 </section>
 
 <section class="wrap section activities" id="activities">
