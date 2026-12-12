@@ -91,40 +91,74 @@ layout: home-modern
   <p class="kicker">Data &amp; methods</p>
   <h2>Research expertise</h2>
   <h3>Data I work with</h3>
-  <p class="atlas-caption">Selected sources from my research. Choose a dataset to visit its official website.</p>
-  <div class="atlas" role="group" aria-label="Dataset links by region">
-    <svg class="atlas-lines" aria-hidden="true" viewBox="0 0 1000 460" fill="none" stroke="currentColor" stroke-width="1.6">
-      <path d="M228 175L125 234M494 135L375 234M546 151L625 234M789 185L875 234"/>
-      <g fill="currentColor" stroke="white" stroke-width="3"><circle cx="228" cy="175" r="9"/><circle cx="494" cy="135" r="9"/><circle cx="546" cy="151" r="9"/><circle cx="789" cy="185" r="9"/></g>
-      <g class="map-labels" font-size="30" font-weight="700" stroke="none" fill="#123d3c" text-anchor="middle"><text x="228" y="224">US</text><text x="454" y="112">UK</text><text x="584" y="199">Europe</text><text x="790" y="235">China</text></g>
-    </svg>
-    <div class="atlas-key">
-      {% assign regions = "US|UK|Europe|China" | split: "|" %}
-      {% for region in regions %}
-      <div>
-        <strong>{{ region }}</strong>
-        {% assign regional = site.data.research_sources | where: "region", region %}
+  <div class="atlas" role="group" aria-label="Explore research data by region">
+    <div class="atlas-map" aria-hidden="true"></div>
+    {% assign regions = "US|UK|Europe|China" | split: "|" %}
+    {% assign names = "United States|United Kingdom|Europe &amp; Israel|China" | split: "|" %}
+    {% for region in regions %}
+    {% assign regional = site.data.research_sources | where: "region", region %}
+    <details class="place place-{{ region | downcase }}" name="atlas-region">
+      <summary aria-label="{{ names[forloop.index0] }}: {{ regional.size }} datasets">{{ region }} <span>{{ regional.size }}</span></summary>
+      <div class="map-panel">
+        <strong>{{ names[forloop.index0] }}</strong>
         {% for source in regional %}
-        <a href="{{ source.url }}" target="_blank" rel="noopener">{{ source.name }} <span aria-hidden="true">↗</span></a>
+        <a href="{{ source.url }}" target="_blank" rel="noopener">
+          {% if source.logo %}<img src="{{ source.logo | relative_url }}" alt="" loading="lazy">{% endif %}
+          <span><b>{{ source.name }}</b><small>{{ source.description }}</small></span>
+          <span aria-hidden="true">↗</span>
+        </a>
         {% endfor %}
       </div>
-      {% endfor %}
-    </div>
-  </div>
-  <div class="expertise-grid sources">
-    {% assign kinds = "Real-world data|Cohort data" | split: "|" %}
-    {% for kind in kinds %}
-    <div>
-      <h4>{{ kind }}</h4>
-      {% assign datasets = site.data.research_sources | where: "kind", kind %}
-      <dl>
-        {% for source in datasets %}
-        <div><dt><a href="{{ source.url }}" target="_blank" rel="noopener">{{ source.name }} <span aria-hidden="true">↗</span></a></dt><dd>{{ source.description }}</dd></div>
-        {% endfor %}
-      </dl>
-    </div>
+    </details>
     {% endfor %}
   </div>
+  <script>
+    (() => {
+      const atlas = document.querySelector('#expertise .atlas');
+      const places = atlas.querySelectorAll('details');
+      function show(place) {
+        places.forEach(item => { item.open = item === place; });
+      }
+      for (const place of places) {
+        const pin = place.querySelector('summary');
+        let timer, hovering = false;
+        place.addEventListener('pointerenter', e => {
+          clearTimeout(timer);
+          if (e.pointerType === 'mouse' && !atlas.querySelector('a:focus-visible')) {
+            hovering = !place.open;
+            show(place);
+          }
+        });
+        place.addEventListener('pointerleave', e => {
+          if (e.pointerType === 'mouse') timer = setTimeout(() => {
+            if (!place.querySelector(':focus-visible') && !(atlas.clientWidth <= 540 && atlas.matches(':hover'))) place.open = false;
+          }, 200);
+        });
+        pin.addEventListener('focus', () => {
+          if (pin.matches(':focus-visible') && !pin.matches(':active')) show(place);
+        });
+        pin.addEventListener('click', e => {
+          if (hovering && place.open && e.detail) e.preventDefault();
+          hovering = false;
+        });
+        place.addEventListener('focusout', e => {
+          if (!place.contains(e.relatedTarget)) place.open = false;
+        });
+        place.addEventListener('keydown', e => {
+          if (e.key === 'Escape') {
+            pin.focus();
+            place.open = false;
+          }
+        });
+      }
+      atlas.addEventListener('pointerleave', e => {
+        if (e.pointerType === 'mouse' && atlas.clientWidth <= 540 && !atlas.querySelector(':focus-visible')) show(null);
+      });
+      document.addEventListener('pointerdown', e => {
+        if (!e.target.closest('.place')) show(null);
+      });
+    })();
+  </script>
   <h3>Methods I use</h3>
   <div class="expertise-grid methods">
     <div><h4>Econometrics</h4><p>To estimate the effects of policies and interventions, I use instrumental variables, regression discontinuity, difference-in-differences and event studies.</p></div>

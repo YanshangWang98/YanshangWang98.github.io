@@ -34,3 +34,21 @@
   title: "Family size and loneliness in later life"
   finding: "In India, each additional child was associated with less loneliness among fathers but more among mothers, particularly in rural areas."
   icon: "M40 29V42M40 29L20 17M40 29L60 17M40 42L20 50M40 42L60 50M47 35a7 7 0 1 1-14 0a7 7 0 1 1 14 0M20 13a5 5 0 1 1-10 0a5 5 0 1 1 10 0M70 13a5 5 0 1 1-10 0a5 5 0 1 1 10 0M20 52a5 5 0 1 1-10 0a5 5 0 1 1 10 0M70 52a5 5 0 1 1-10 0a5 5 0 1 1 10 0"
+
+- page: "https://onlinelibrary.wiley.com/doi/full/10.1155/2024/4110906"
+  topic: "Health Economics"
+  title: "College expansion and depressive symptoms in China"
+  finding: "Using changes in college enrollment to study access to higher education, we found no evidence that attending college reduced depressive symptoms."
+  icon: "M6 23L40 8L74 23L40 38ZM19 30V46Q40 60 61 46V30M71 25V47M68 52L71 46L74 52"
+
+- page: "https://www.sciencedirect.com/science/article/pii/S0920996424000343"
+  topic: "Health Economics"
+  title: "Does college education reduce the risk of schizophrenia?"
+  finding: "Using regional differences in China’s expansion of college enrollment, we estimated that college education reduced schizophrenia risk by 4.2 percentage points."
+  icon: "M9 22L40 7L71 22ZM12 51H68M8 57H72M18 28V45M33 28V45M47 28V45M62 28V45"
+
+- page: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9438466/"
+  topic: "Implementation Science"
+  title: "Collaborative care for people with diabetes and depression"
+  finding: "Our meta-analysis found that patients receiving collaborative care were more likely to respond to depression treatment than those receiving usual care."
+  icon: "M12 11H68M12 52H68M40 15V48M16 21H42M34 31H62M23 41H49M25 17H33V25H25ZM44 27H52V35H44ZM32 37H40V45H32Z"
