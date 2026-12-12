@@ -1,0 +1,30 @@
+# Match by article URL so new weekly records do not change the selection.
+- page: "https://www.nature.com/articles/s41467-025-58120-x"
+  title: "The cost of treating diabetes and depression together"
+  finding: "Over one year, integrated care cost about $7,400–$7,900 per additional quality-adjusted life year, depending on whose costs were counted."
+  icon: "M12 52H68M18 45V35H27V45ZM35 45V26H44V45ZM52 45V15H61V45ZM17 23L32 13L41 16L54 6M47 6H54V13"
+
+- page: "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1005087"
+  title: "Multimorbidity and access to care in 31 countries"
+  finding: "Among adults with a physical or psychological condition, an additional cognitive disorder was not associated with more hospital use."
+  icon: "M65 32A25 25 0 1 1 15 32A25 25 0 1 1 65 32M15 32H65M40 7C22 19 22 45 40 57C58 45 58 19 40 7M20 17Q40 27 60 17M20 47Q40 37 60 47"
+
+- page: "https://diabetesjournals.org/care/article/doi/10.2337/dc24-1593/157603/Effect-of-Community-Based-Integrated-Care-for"
+  title: "Integrated care in community health centers"
+  finding: "At 12 months, 62% of patients receiving integrated care had at least halved their depressive symptoms, compared with 31% receiving enhanced usual care."
+  icon: "M13 55V20L40 7L67 20V55H13ZM32 55V41H48V55M37 18H43V24H49V30H43V36H37V30H31V24H37ZM20 34H25M55 34H60"
+
+- page: "https://doi.org/10.1093/ije/dyag209"
+  title: "How a cancer diagnosis affects a spouse"
+  finding: "Spouses reported more depressive symptoms after a partner’s cancer diagnosis. The increase was smaller among those who exercised or took part in social activities."
+  icon: "M33 21a9 9 0 1 1-18 0a9 9 0 1 1 18 0M65 21a9 9 0 1 1-18 0a9 9 0 1 1 18 0M7 52C7 29 34 27 40 45C46 27 73 29 73 52M29 49H36L40 42L44 55L48 49H54"
+
+- page: "https://doi.org/10.1093/aje/kwag175"
+  title: "Does integrated care change how people use services?"
+  finding: "At 12 months, participants receiving integrated care averaged 1.35 more outpatient visits than those in the control group."
+  icon: "M13 12H67V55H13ZM13 23H67M25 7V17M55 7V17M22 32H28M37 32H43M52 32H58M22 43H28M37 43H43M51 43L55 47L62 38"
+
+- page: "https://doi.org/10.1186/s12916-026-05232-w"
+  title: "Family size and loneliness in later life"
+  finding: "In India, each additional child was associated with less loneliness among fathers but more among mothers, particularly in rural areas."
+  icon: "M40 29V42M40 29L20 17M40 29L60 17M40 42L20 50M40 42L60 50M47 35a7 7 0 1 1-14 0a7 7 0 1 1 14 0M20 13a5 5 0 1 1-10 0a5 5 0 1 1 10 0M70 13a5 5 0 1 1-10 0a5 5 0 1 1 10 0M20 52a5 5 0 1 1-10 0a5 5 0 1 1 10 0M70 52a5 5 0 1 1-10 0a5 5 0 1 1 10 0"
