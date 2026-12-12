@@ -48,9 +48,25 @@ nav a:hover,.profile-links a:hover,.paper h3 a:hover { color:var(--accent) }
 .hero-band { position:relative; isolation:isolate; overflow:hidden; background:linear-gradient(108deg,#faf9f4 12%,#f4f8f4 52%,#dceee8); border-bottom:1px solid var(--line) }
 .hero { display:grid; grid-template-columns:1.65fr 1fr; align-items:center; gap:5%; padding:clamp(58px,6vw,88px) 0 }
 .hero-copy { grid-area:1/1 }
-.portrait { position:relative; justify-self:center; width:min(90%,356px); aspect-ratio: .91; border-radius:50% 50% 10px 10px / 45.5% 45.5% 10px 10px }
+.portrait { position:relative; justify-self:center; width:min(100%,400px); aspect-ratio: .91; border-radius:50% 50% 10px 10px / 45.5% 45.5% 10px 10px }
 .portrait::before { content:""; position:absolute; inset:-12px 12px 12px -12px; border:1px solid #63998f; border-radius:inherit; z-index:-1 }
-.hero-photo { display:block; object-fit:cover; width:100%; height:100%; border-radius:inherit; box-shadow:0 15px 34px #133d3521 }
+.portrait-frame {
+  position:absolute;
+  inset:0;
+  overflow:hidden;
+  border-radius:inherit;
+  box-shadow:0 15px 34px #133d3521;
+}
+/* Center the closer crop horizontally, leaving room above the head. */
+.hero-photo {
+  display:block;
+  position:absolute;
+  width:130%;
+  height:130%;
+  left:-15%;
+  top:-4%;
+  object-fit:cover;
+}
 .eyebrow,.kicker { font-weight:700; font-size:.77rem; letter-spacing:.14em; text-transform:uppercase; color:var(--accent); margin-bottom:14px }
 .kicker { display:flex; align-items:center; gap:12px }
 .kicker::before { content:""; width:34px; height:2px; background:currentColor }
@@ -170,7 +186,7 @@ nav a:hover,.profile-links a:hover,.paper h3 a:hover { color:var(--accent) }
 @media(max-width:800px) {
   .hero { grid-template-columns:1fr; gap:30px; padding:42px 0; text-align:center }
   .hero-copy { grid-area:auto }
-  .portrait { width:175px; aspect-ratio:1; border-radius:50% }
+  .portrait { width:min(100%,210px); aspect-ratio:1; border-radius:50% }
   .portrait::before { inset:-6px; border-color:#75a79d }
   .currents { width:100%; height:260px; opacity:.18 }
   .role { margin-bottom:14px }

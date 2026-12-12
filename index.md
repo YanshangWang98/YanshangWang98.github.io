@@ -40,7 +40,11 @@ layout: home-modern
   </g>
 </svg>
 <section class="wrap hero" aria-labelledby="hero-title">
-  <div class="portrait"><img class="hero-photo" src="{{ site.avatar | relative_url }}" alt="Portrait of Yanshang Wang" width="240" height="240"></div>
+  <div class="portrait">
+    <div class="portrait-frame">
+      <img class="hero-photo" src="{{ site.avatar | relative_url }}" alt="Portrait of Yanshang Wang" width="3924" height="3405">
+    </div>
+  </div>
   <div class="hero-copy"><p class="eyebrow"><span>Social epidemiology</span> · <span>Health economics</span><span class="topic-break"> · </span><span>Causal inference</span></p>
     <h1 id="hero-title">Yanshang Wang</h1>
     <p class="role">Research Fellow<span class="role-break"> · </span><a href="{{ site.subaffiliation_link }}">Faculty of Brain Sciences</a>, <a href="{{ site.affiliation_link }}">UCL</a></p>
