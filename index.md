@@ -46,7 +46,7 @@ layout: home-modern
     </div>
   </div>
   <div class="hero-copy"><p class="eyebrow"><span>Social epidemiology</span> · <span>Health economics</span><span class="topic-break"> · </span><span>Causal inference</span></p>
-    <h1 id="hero-title">Yanshang Wang <span lang="zh-Hans" class="cn-name">王延赏</span></h1>
+    <h1 id="hero-title">Yanshang Wang</h1>
     <p class="role">Research Fellow<span class="role-break"> · </span><a href="{{ site.subaffiliation_link }}">Faculty of Brain Sciences</a>, <a href="{{ site.affiliation_link }}">UCL</a></p>
     <p class="lead">I combine epidemiology and econometrics to study aging, mental health and healthcare use with large-scale health data.</p>
     <div class="hero-links"><a class="button primary" href="{{ '/publications.html' | relative_url }}?v={{ site.time | date: '%Y%m%d%H%M' }}">Explore publications <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a><a class="button" href="{{ site.cv_link | relative_url }}"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg> Download CV</a><a class="email-link" href="mailto:{{ site.email }}"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="5" width="19" height="14" rx="2"/><path d="m3 6 9 7 9-7"/></svg> Email me</a></div>
@@ -55,7 +55,7 @@ layout: home-modern
 </section></div>
 
 <section class="wrap section about-grid" id="about">
-  <div><p class="kicker">About</p><h2>Research that connects evidence with care</h2>
+  <div><p class="kicker">About</p><h2>From health economics to population health</h2>
     <p>My PhD at Peking University focused on health economics, econometrics and causal inference.</p>
     <p>At <a href="{{ site.affiliation_link }}">UCL</a>, my research now centres on epidemiology and large-scale real-world health data, including electronic health records and longitudinal cohorts.</p>
     <p>In collaboration with the Heidelberg Institute of Global Health, I bring together data from more than 30 countries to study aging and global health.</p>
@@ -63,62 +63,72 @@ layout: home-modern
   <aside class="focus" aria-label="Research focus"><h3>Current focus</h3><ul><li><svg class="topic-icon" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="5" cy="16" r="3"/><circle cx="19" cy="16" r="3"/><circle cx="12" cy="5" r="3"/><path d="m7 13 3-5m4 0 3 5M8 16h8"/></svg>Causal inference and population health</li><li><svg class="topic-icon" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><path d="M12 6v6l4 2"/></svg>Aging and healthcare services</li><li><svg class="topic-icon" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12h5l3-8 4 16 3-8h5"/></svg>Mental health and social epidemiology</li></ul></aside>
 </section>
 
-<section class="section vision" id="research">
-  <div class="wrap">
-    <p class="kicker">Research vision</p>
-    <h2>What changes health as people age, and where can care make a difference?</h2>
-    <p class="vision-copy">I combine econometrics and epidemiology to distinguish the effects of policies and care from the differences between people who receive them. Comparing populations across countries helps me ask who benefits and who is left out.</p>
-    <div class="questions">
-      <article><span>01 / Population health</span><h3>Does more schooling improve mental health?</h3><p>I use changes in education policy to study how access to college affects mental health later in life.</p></article>
-      <article><span>02 / Aging</span><h3>When does the need for care go unmet?</h3><p>I compare how older adults with multiple conditions use services across countries and income groups.</p></article>
-      <article><span>03 / Integrated care</span><h3>What happens when care is coordinated?</h3><p>I study how treating diabetes and depression together affects patients’ health, use of services and costs.</p></article>
-    </div>
-    <a class="text-link" href="{{ '/projects.html' | relative_url }}">Explore research projects <span aria-hidden="true">→</span></a>
-  </div>
-</section>
-
 <section class="wrap section" id="selected-publications"><div class="heading"><div><p class="kicker">Publications</p><h2>Selected publications</h2></div><a class="text-link" href="{{ '/publications.html' | relative_url }}?v={{ site.time | date: '%Y%m%d%H%M' }}">View all publications <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></div>
   <p class="publication-summary"><strong>As a first or corresponding author,</strong> I have published in journals including <em>Nature Communications</em>, <em>PLOS Medicine</em>, <em>Diabetes Care</em>, <em>International Journal of Epidemiology</em>, <em>American Journal of Epidemiology</em>, and <em>BMC Medicine</em>.</p>
+  {% assign topics = "Health Economics|Social Epidemiology|Implementation Science" | split: "|" %}
+  {% for topic in topics %}
+  <h3 class="study-group">{{ topic }}</h3>
   <div class="selected-grid">
-    {% for feature in site.data.selected %}
+    {% assign selections = site.data.selected | where: "topic", topic %}
+    {% for feature in selections %}
     {% assign paper = site.data.publications.main | where: "page", feature.page | first %}
     {% if paper and paper.notes == "Published" %}
     <article class="study">
       <svg viewBox="0 0 80 64" width="80" height="64" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{ feature.icon }}"/></svg>
       <div>
         <p class="study-meta">{{ paper.conference | escape }} · {{ paper.year }}</p>
-        <h3><a href="{{ paper.page | escape }}" title="{{ paper.title | escape }}" target="_blank" rel="noopener">{{ feature.title | escape }}<svg class="external" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></h3>
+        <h4><a href="{{ paper.page | escape }}" title="{{ paper.title | escape }}" target="_blank" rel="noopener">{{ feature.title | escape }}<svg class="external" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></h4>
         <p>{{ feature.finding | escape }}</p>
       </div>
     </article>
     {% endif %}
     {% endfor %}
   </div>
+  {% endfor %}
 </section>
 
 <section class="wrap section experience" id="expertise">
   <p class="kicker">Data &amp; methods</p>
   <h2>Research expertise</h2>
-  <div class="expertise-grid">
+  <h3>Data I work with</h3>
+  <p class="atlas-caption">Selected sources from my research. Choose a dataset to visit its official website.</p>
+  <div class="atlas" role="group" aria-label="Dataset links by region">
+    <svg class="atlas-lines" aria-hidden="true" viewBox="0 0 1000 460" fill="none" stroke="currentColor" stroke-width="1.6">
+      <path d="M228 175L125 234M494 135L375 234M546 151L625 234M789 185L875 234"/>
+      <g fill="currentColor" stroke="white" stroke-width="3"><circle cx="228" cy="175" r="9"/><circle cx="494" cy="135" r="9"/><circle cx="546" cy="151" r="9"/><circle cx="789" cy="185" r="9"/></g>
+      <g class="map-labels" font-size="30" font-weight="700" stroke="none" fill="#123d3c" text-anchor="middle"><text x="228" y="224">US</text><text x="454" y="112">UK</text><text x="584" y="199">Europe</text><text x="790" y="235">China</text></g>
+    </svg>
+    <div class="atlas-key">
+      {% assign regions = "US|UK|Europe|China" | split: "|" %}
+      {% for region in regions %}
+      <div>
+        <strong>{{ region }}</strong>
+        {% assign regional = site.data.research_sources | where: "region", region %}
+        {% for source in regional %}
+        <a href="{{ source.url }}" target="_blank" rel="noopener">{{ source.name }} <span aria-hidden="true">↗</span></a>
+        {% endfor %}
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+  <div class="expertise-grid sources">
+    {% assign kinds = "Real-world data|Cohort data" | split: "|" %}
+    {% for kind in kinds %}
     <div>
-      <h3>Data I work with</h3>
-      <dl class="data-list">
-        <div><dt>CPRD</dt><dd>UK primary care records</dd></div>
-        <div><dt>ALSPAC</dt><dd>UK birth cohort following families across generations</dd></div>
-        <div><dt>Connected Bradford</dt><dd>Linked health and administrative records in Bradford, UK</dd></div>
-        <div><dt>All of Us</dt><dd>US population health research program</dd></div>
-        <div><dt>CHARLS, ELSA, HRS, SHARE &amp; others</dt><dd>Harmonized aging cohorts across more than 30 countries</dd></div>
+      <h4>{{ kind }}</h4>
+      {% assign datasets = site.data.research_sources | where: "kind", kind %}
+      <dl>
+        {% for source in datasets %}
+        <div><dt><a href="{{ source.url }}" target="_blank" rel="noopener">{{ source.name }} <span aria-hidden="true">↗</span></a></dt><dd>{{ source.description }}</dd></div>
+        {% endfor %}
       </dl>
     </div>
-    <div>
-      <h3>Methods I use</h3>
-      <dl class="method-list">
-        <div><dt>Causal inference</dt><dd>Instrumental variables, regression discontinuity, difference-in-differences and event studies</dd></div>
-        <div><dt>Social epidemiology</dt><dd>Longitudinal cohort studies and analysis of electronic health records</dd></div>
-        <div><dt>Health economics</dt><dd>Economic evaluation of interventions, healthcare use and costs</dd></div>
-        <div><dt>Data analysis</dt><dd>Cross-country data harmonization and statistical analysis in R and Stata</dd></div>
-      </dl>
-    </div>
+    {% endfor %}
+  </div>
+  <h3>Methods I use</h3>
+  <div class="expertise-grid methods">
+    <div><h4>Econometrics</h4><p>To estimate the effects of policies and interventions, I use instrumental variables, regression discontinuity, difference-in-differences and event studies.</p></div>
+    <div><h4>Epidemiology</h4><p>I analyze longitudinal cohorts and electronic health records, harmonize data across countries and evaluate interventions in cluster-randomized trials.</p></div>
   </div>
 </section>
 
