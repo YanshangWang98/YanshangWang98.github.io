@@ -147,7 +147,16 @@ nav a:hover,.profile-links a:hover,.study h4 a:hover { color:var(--accent) }
 .place-us { --x:22.8%; --y:17cqw }
 .place-uk { --x:49.4%; --y:13.2cqw; --shift:-100% }
 .place-europe { --x:53.6%; --y:14.2cqw; --shift:0% }
-.place-china { --x:79%; --y:17.8cqw }
+.place-asia { --x:84%; --y:17.8cqw }
+.place-india { --x:71%; --y:23cqw }
+.place-latam { --x:29%; --y:30cqw }
+.place-africa { --x:57%; --y:35cqw }
+.cohort-note { margin-top:12px; max-width:76ch }
+.cohort-note strong { color:var(--accent) }
+.map-panel { max-height:min(380px,55vh); overflow-y:auto; overscroll-behavior:contain }
+.map-panel strong { position:sticky; top:-12px; background:white }
+.about-grid .institution-icon[src*="UCL_"] { width:2.8em }
+.education-grid .institution-icon[src*="Imperial_"] { width:66px }
 .place summary { position:absolute; top:var(--y); left:var(--x); transform:translate(var(--shift,-50%),-50%); cursor:pointer; list-style:none; display:flex; align-items:center; gap:8px; color:white; background:#104b49; padding:7px 10px; border-radius:24px; border:2px solid white; box-shadow:0 3px 12px #12393933; font:600 .94rem/1.25 'DM Sans',sans-serif }
 .place summary::-webkit-details-marker { display:none }
 .place summary span { background:#cff3dc; color:#153c36; border-radius:50%; font-size:.8rem; line-height:21px; width:21px; text-align:center }
@@ -162,7 +171,7 @@ nav a:hover,.profile-links a:hover,.study h4 a:hover { color:var(--accent) }
 .dataset-icon img + svg { display:none }
 .institution-icon { display:inline-block; width:1.25em; height:1.25em; object-fit:contain; vertical-align:-.24em; margin-right:.32em }
 .education-grid strong a { display:flex; gap:10px; align-items:center; margin:12px 0 6px; color:var(--ink); line-height:1.35 }
-.education-grid .institution-icon { flex:none; width:34px; height:34px; padding:4px; background:white; border:1px solid var(--line); border-radius:8px; margin:0 }
+.education-grid .institution-icon { flex:none; width:44px; height:44px; padding:3px; background:white; border:1px solid var(--line); border-radius:8px; margin:0 }
 .education-grid p>a:hover,.education-grid strong a:hover { color:var(--accent) }
 .map-panel small { display:block; margin-top:2px; color:var(--muted); font-size:.82rem }
 .methods { column-gap:2% }
@@ -174,15 +183,29 @@ nav a:hover,.profile-links a:hover,.study h4 a:hover { color:var(--accent) }
 @media (hover:none) {
   .map-panel { position:relative; inset:auto; width:100%; box-shadow:none }
 }
-@container (max-width:540px) {
+@container (max-width:760px) {
   .map-panel { position:relative; inset:auto; width:100%; box-shadow:none }
   .atlas-map { aspect-ratio:1000/640; background-size:100% auto }
-  .place-uk { --y:17cqw }
-  .place-europe { --y:23cqw }
-  .place-us { --y:32cqw; --x:18% }
-  .place-china { --y:39cqw; --x:81% }
+  .place-uk { --y:16cqw }
+  .place-europe { --y:21cqw }
+  .place-us { --y:28cqw; --x:18% }
+  .place-asia { --y:32cqw }
+  .place-india { --y:42cqw; --x:69% }
+  .place-africa { --y:53cqw; --x:54% }
+  .place-latam { --y:44cqw; --x:25% }
   .place summary { min-height:40px; padding:5px 7px }
   .map-panel a { min-height:48px }
+}
+@container (max-width:450px) {
+  .atlas-map { aspect-ratio:1000/800 }
+  .place summary { font-size:.76rem; gap:3px; padding:4px 6px }
+  .place-us { --y:35cqw }
+  .place-uk { --y:19cqw }
+  .place-europe { --y:22cqw }
+  .place-asia { --y:38cqw }
+  .place-india { --y:54cqw }
+  .place-latam { --y:53cqw }
+  .place-africa { --y:70cqw }
 }
 /* Projects */
 .project-page h1 { font-size:clamp(2.4rem,5vw,4.5rem); margin-bottom:36px }
