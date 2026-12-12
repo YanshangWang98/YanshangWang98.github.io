@@ -17,18 +17,21 @@
   kind: "Cohort data"
 
 - name: "All of Us"
+  logo: "https://www.researchallofus.org/wp-content/themes/research-hub-wordpress-theme/media/nav/logos-fpo-logo.svg"
   region: "US"
   description: "Population health and precision medicine"
   url: "https://www.researchallofus.org/"
   kind: "Cohort data"
 
 - name: "CHARLS"
+  logo: "https://charls.pku.edu.cn/en/dfiles/14435/public/images/v2/h_logo.jpg"
   region: "China"
   description: "Health and retirement in China"
   url: "https://charls.pku.edu.cn/en/"
   kind: "Cohort data"
 
 - name: "ELSA"
+  logo: "https://static.wixstatic.com/media/540eba_dbfe85f56cd042dc9ad9382a0840cc14%7Emv2.png/v1/fill/w_192%2Ch_192%2Clg_1%2Cusm_0.66_1.00_0.01/540eba_dbfe85f56cd042dc9ad9382a0840cc14%7Emv2.png"
   region: "UK"
   description: "Aging in England"
   url: "https://www.elsa-project.ac.uk/"
@@ -41,6 +44,7 @@
   kind: "Cohort data"
 
 - name: "SHARE"
+  logo: "https://share-eric.eu/Resources/Public/Images/share-eric-logo.svg"
   region: "Europe"
   description: "Health, aging and retirement in Europe and Israel"
   url: "https://share-eric.eu/"

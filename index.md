@@ -56,9 +56,9 @@ layout: home-modern
 
 <section class="wrap section about-grid" id="about">
   <div><p class="kicker">About</p><h2>From health economics to population health</h2>
-    <p>My PhD at Peking University focused on health economics, econometrics and causal inference.</p>
-    <p>At <a href="{{ site.affiliation_link }}">UCL</a>, my research now centres on epidemiology and large-scale real-world health data, including electronic health records and longitudinal cohorts.</p>
-    <p>In collaboration with the Heidelberg Institute of Global Health, I bring together data from more than 30 countries to study aging and global health.</p>
+    <p>My PhD at <a href="https://www.pku.edu.cn/" target="_blank" rel="noopener"><img class="institution-icon" src="https://www.pku.edu.cn/pku_logo_red.png" width="24" height="24" referrerpolicy="no-referrer" alt="" loading="lazy" onerror="this.remove()">Peking University</a> focused on health economics, econometrics and causal inference.</p>
+    <p>At <a href="{{ site.affiliation_link }}"><img class="institution-icon" src="https://www.ucl.ac.uk/favicon.ico" width="24" height="24" referrerpolicy="no-referrer" alt="" loading="lazy" onerror="this.remove()">UCL</a>, my research now centres on epidemiology and large-scale real-world health data, including electronic health records and longitudinal cohorts.</p>
+    <p>In collaboration with the <a href="https://www.klinikum.uni-heidelberg.de/heidelberger-institut-fuer-global-health" target="_blank" rel="noopener"><img class="institution-icon" src="https://www.klinikum.uni-heidelberg.de/_assets/c7b4bcee798be8f9b94acea03fdf0dc6/Favicons/favicon.svg" width="24" height="24" referrerpolicy="no-referrer" alt="" loading="lazy" onerror="this.remove()">Heidelberg Institute of Global Health</a>, I bring together data from more than 30 countries to study aging and global health.</p>
   </div>
   <aside class="focus" aria-label="Research focus"><h3>Current focus</h3><ul><li><svg class="topic-icon" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="5" cy="16" r="3"/><circle cx="19" cy="16" r="3"/><circle cx="12" cy="5" r="3"/><path d="m7 13 3-5m4 0 3 5M8 16h8"/></svg>Causal inference and population health</li><li><svg class="topic-icon" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><path d="M12 6v6l4 2"/></svg>Aging and healthcare services</li><li><svg class="topic-icon" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12h5l3-8 4 16 3-8h5"/></svg>Mental health and social epidemiology</li></ul></aside>
 </section>
@@ -98,12 +98,21 @@ layout: home-modern
     {% for region in regions %}
     {% assign regional = site.data.research_sources | where: "region", region %}
     <details class="place place-{{ region | downcase }}" name="atlas-region">
-      <summary aria-label="{{ names[forloop.index0] }}: {{ regional.size }} datasets">{{ region }} <span>{{ regional.size }}</span></summary>
+      <summary aria-label="{{ names[forloop.index0] }}: {{ regional.size }} dataset{% if regional.size != 1 %}s{% endif %}">{{ region }} <span>{{ regional.size }}</span></summary>
       <div class="map-panel">
         <strong>{{ names[forloop.index0] }}</strong>
         {% for source in regional %}
         <a href="{{ source.url }}" target="_blank" rel="noopener">
-          {% if source.logo %}<img src="{{ source.logo | relative_url }}" alt="" loading="lazy">{% endif %}
+          <span class="dataset-icon" aria-hidden="true">
+            {% if source.logo %}<img src="{{ source.logo | escape }}" alt="" referrerpolicy="no-referrer" loading="lazy" onerror="this.remove()">{% endif %}
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+              {% if source.kind == "Real-world data" %}
+              <path d="M5 3H19V21H5ZM9 9H15M12 6V12M9 16H15"/>
+              {% else %}
+              <circle cx="9" cy="8" r="4"/><path d="M2 21V19A7 6 0 0 1 16 19V21M16 5A4 4 0 0 1 16 12M18 14Q22 15 22 21"/>
+              {% endif %}
+            </svg>
+          </span>
           <span><b>{{ source.name }}</b><small>{{ source.description }}</small></span>
           <span aria-hidden="true">↗</span>
         </a>
@@ -168,9 +177,9 @@ layout: home-modern
 
 <section class="section tint" id="education"><div class="wrap"><p class="kicker">Education</p><h2>Education and research training</h2>
   <div class="education-grid">
-    <article><span class="education-years">2020–2025</span><h3>Ph.D.</h3><p><strong>Peking University</strong> China Center for Health Development Studies</p></article>
-    <article><span class="education-years">Apr 2024–Apr 2025</span><h3>Visiting Researcher</h3><p><strong>Imperial College London</strong> School of Public Health</p></article>
-    <article><span class="education-years">2016–2020</span><h3>B.A.</h3><p><strong>Tianjin Medical University</strong> School of Public Health</p></article>
+    <article><span class="education-years">2020–2025</span><h3>Ph.D.</h3><p><strong><a href="https://www.pku.edu.cn/" target="_blank" rel="noopener"><img class="institution-icon" src="https://www.pku.edu.cn/pku_logo_red.png" width="24" height="24" referrerpolicy="no-referrer" alt="" loading="lazy" onerror="this.remove()">Peking University</a></strong> <a href="https://www.cchds.pku.edu.cn/english/" target="_blank" rel="noopener">China Center for Health Development Studies</a></p></article>
+    <article><span class="education-years">Apr 2024–Apr 2025</span><h3>Visiting Researcher</h3><p><strong><a href="https://www.imperial.ac.uk/" target="_blank" rel="noopener"><img class="institution-icon" src="https://www.imperial.ac.uk/assets/website/images/favicon/favicon.svg" width="24" height="24" referrerpolicy="no-referrer" alt="" loading="lazy" onerror="this.remove()">Imperial College London</a></strong> <a href="https://www.imperial.ac.uk/school-public-health/" target="_blank" rel="noopener">School of Public Health</a></p></article>
+    <article><span class="education-years">2016–2020</span><h3>B.A.</h3><p><strong><a href="https://www.tmu.edu.cn/" target="_blank" rel="noopener"><img class="institution-icon" src="https://www.tmu.edu.cn/favicon.ico" width="24" height="24" referrerpolicy="no-referrer" alt="" loading="lazy" onerror="this.remove()">Tianjin Medical University</a></strong> School of Public Health</p></article>
   </div>
 </div></section>
 
@@ -185,6 +194,6 @@ layout: home-modern
   </ul>
 </section>
 
-<section class="section tint" id="contact"><div class="wrap contact-grid"><div><p class="kicker">Contact</p><h2>Let's connect</h2><p>Faculty of Brain Sciences, UCL<br>London, United Kingdom</p><a class="text-link" href="mailto:{{ site.email }}">{{ site.email }}</a>{% if site.email2 %}<br><a class="text-link" href="mailto:{{ site.email2 }}">{{ site.email2 }}</a>{% endif %}</div>
+<section class="section tint" id="contact"><div class="wrap contact-grid"><div><p class="kicker">Contact</p><h2>Let's connect</h2><p><a href="{{ site.subaffiliation_link }}">Faculty of Brain Sciences</a>, <a href="{{ site.affiliation_link }}">UCL</a><br>London, United Kingdom</p><a class="text-link" href="mailto:{{ site.email }}">{{ site.email }}</a>{% if site.email2 %}<br><a class="text-link" href="mailto:{{ site.email2 }}">{{ site.email2 }}</a>{% endif %}</div>
   <div class="wechat"><h3>HEpi Lab on WeChat</h3><p>Scan the QR code to follow the account.</p><details><summary>Show QR code</summary><img src="{{ site.wechat_qr | relative_url }}" alt="QR code for HEpi Lab on WeChat" width="320" height="108"></details></div>
 </div></section>
