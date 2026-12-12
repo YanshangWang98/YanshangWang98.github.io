@@ -66,7 +66,7 @@ layout: home-modern
 <section class="section tint" id="education"><div class="wrap"><p class="kicker">Education</p><h2>Education and research training</h2>
   <div class="education-grid">
     <article><span class="education-years">2020–2025</span><h3>Ph.D.</h3><p><strong><a href="https://www.pku.edu.cn/" target="_blank" rel="noopener"><img class="institution-icon" src="https://www.pku.edu.cn/pku_logo_red.png" width="24" height="24" referrerpolicy="no-referrer" alt="" loading="lazy" onerror="this.remove()">Peking University</a></strong> <a href="https://www.cchds.pku.edu.cn/english/" target="_blank" rel="noopener">China Center for Health Development Studies</a></p></article>
-    <article><span class="education-years">Apr 2024–Apr 2025</span><h3>Visiting Researcher</h3><p><strong><a href="https://www.imperial.ac.uk/" target="_blank" rel="noopener"><img class="institution-icon" src="https://upload.wikimedia.org/wikipedia/commons/0/06/Imperial_College_London_new_logo.png" width="24" height="24" referrerpolicy="no-referrer" alt="" loading="lazy" onerror="this.remove()">Imperial College London</a></strong> <a href="https://www.imperial.ac.uk/school-public-health/" target="_blank" rel="noopener">School of Public Health</a></p></article>
+    <article><span class="education-years">Apr 2024–Apr 2025</span><h3>Visiting Researcher</h3><p><strong><a href="https://www.imperial.ac.uk/" target="_blank" rel="noopener"><svg class="institution-icon" aria-hidden="true" width="44" height="44" viewBox="0 0 310 310"><rect width="310" height="310" fill="#0000cd"/><path fill="#fff" d="M84.5 58.13v35.22h53.57v123.3H84.5v35.23h142.86v-35.23h-53.57V93.35h53.57V58.13Z"/></svg>Imperial College London</a></strong> <a href="https://www.imperial.ac.uk/school-public-health/" target="_blank" rel="noopener">School of Public Health</a></p></article>
     <article><span class="education-years">2016–2020</span><h3>B.A.</h3><p><strong><a href="https://www.tmu.edu.cn/" target="_blank" rel="noopener"><img class="institution-icon" src="https://upload.wikimedia.org/wikipedia/en/e/e4/Tianjin_Medical_University_logo.png" width="24" height="24" referrerpolicy="no-referrer" alt="" loading="lazy" onerror="this.remove()">Tianjin Medical University</a></strong> School of Public Health</p></article>
   </div>
 </div></section>
@@ -99,7 +99,6 @@ layout: home-modern
   <p class="kicker">Data &amp; methods</p>
   <h2>Research expertise</h2>
   <h3>Data I work with</h3>
-  <p class="cohort-note">In one study, we harmonized data from <strong>17 aging studies across 44 countries</strong> (1999–2022) to study biobehavioral aging in adults aged 50 and older.</p>
   <div class="atlas" role="group" aria-label="Explore research data by region">
     <div class="atlas-map" aria-hidden="true"></div>
     {% assign regions = "US|UK|Europe|Asia|India|LatAm|Africa" | split: "|" %}
