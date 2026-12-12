@@ -157,7 +157,13 @@ nav a:hover,.profile-links a:hover,.study h4 a:hover { color:var(--accent) }
 .map-panel a { display:flex; align-items:center; gap:10px; padding:8px; border-top:1px solid var(--line); font-size:.95rem }
 .map-panel a:is(:hover,:focus-visible) { background:var(--wash); text-decoration:none }
 .map-panel a span:last-child { margin-left:auto }
-.map-panel img { width:52px; max-height:38px; object-fit:contain }
+.dataset-icon { display:grid; place-items:center; flex:0 0 60px; height:42px; background:white; border:1px solid var(--line); border-radius:8px }
+.dataset-icon img { width:54px; height:34px; object-fit:contain }
+.dataset-icon img + svg { display:none }
+.institution-icon { display:inline-block; width:1.25em; height:1.25em; object-fit:contain; vertical-align:-.24em; margin-right:.32em }
+.education-grid strong a { display:flex; gap:10px; align-items:center; margin:12px 0 6px; color:var(--ink); line-height:1.35 }
+.education-grid .institution-icon { flex:none; width:34px; height:34px; padding:4px; background:white; border:1px solid var(--line); border-radius:8px; margin:0 }
+.education-grid p>a:hover,.education-grid strong a:hover { color:var(--accent) }
 .map-panel small { display:block; margin-top:2px; color:var(--muted); font-size:.82rem }
 .methods { column-gap:2% }
 .methods p { margin-top:12px; font-size:1rem }
