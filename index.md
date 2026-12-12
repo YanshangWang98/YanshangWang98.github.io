@@ -2,14 +2,51 @@
 layout: home-modern
 ---
 
-<div class="hero-band"><section class="wrap hero" aria-labelledby="hero-title">
-  <img class="hero-photo" src="{{ site.avatar | relative_url }}" alt="Portrait of Yanshang Wang" width="240" height="240">
-  <div><p class="eyebrow">Social epidemiology · Health economics · Causal inference</p>
+<div class="hero-band">
+<svg class="currents" viewBox="0 0 840 540" preserveAspectRatio="none" aria-hidden="true" fill="none" stroke="currentColor" stroke-width=".85">
+  <defs><linearGradient id="fade"><stop stop-color="white" stop-opacity="0"/><stop offset=".55" stop-color="white"/></linearGradient><mask id="flow"><rect width="840" height="540" fill="url(#fade)"/></mask></defs>
+  <g mask="url(#flow)">
+    <path d="M0 445C240 437 306 60 545 175S754 60 850 8"/>
+    <path d="M0 450C240 430 306 71 545 182S754 71 850 19"/>
+    <path d="M0 455C240 423 306 82 545 189S754 82 850 30"/>
+    <path d="M0 460C240 416 306 93 545 196S754 93 850 41"/>
+    <path d="M0 465C240 409 306 104 545 203S754 104 850 52"/>
+    <path d="M0 470C240 402 306 115 545 210S754 115 850 63"/>
+    <path d="M0 475C240 395 306 126 545 217S754 126 850 74"/>
+    <path d="M0 480C240 388 306 137 545 224S754 137 850 85"/>
+    <path d="M0 485C240 381 306 148 545 231S754 148 850 96"/>
+    <path d="M0 490C240 374 306 159 545 238S754 159 850 107"/>
+    <path d="M0 495C240 367 306 170 545 245S754 170 850 118"/>
+    <path d="M0 500C240 360 306 181 545 252S754 181 850 129"/>
+    <path d="M0 505C240 353 306 192 545 259S754 192 850 140"/>
+    <path d="M0 510C240 346 306 203 545 266S754 203 850 151"/>
+    <path d="M0 515C240 339 306 214 545 273S754 214 850 162"/>
+    <path d="M0 520C240 332 306 225 545 280S754 225 850 173"/>
+    <path d="M0 525C240 325 306 236 545 287S754 236 850 184"/>
+    <path d="M0 530C240 318 306 247 545 294S754 247 850 195"/>
+    <path d="M0 535C240 311 306 258 545 301S754 258 850 206"/>
+    <path d="M0 540C240 304 306 269 545 308S754 269 850 217"/>
+    <path d="M0 545C240 297 306 280 545 315S754 280 850 228"/>
+    <path d="M0 550C240 290 306 291 545 322S754 291 850 239"/>
+    <path d="M0 555C240 283 306 302 545 329S754 302 850 250"/>
+    <path d="M0 560C240 276 306 313 545 336S754 313 850 261"/>
+    <path d="M0 565C240 269 306 324 545 343S754 324 850 272"/>
+    <path d="M0 570C240 262 306 335 545 350S754 335 850 283"/>
+    <path d="M0 575C240 255 306 346 545 357S754 346 850 294"/>
+    <path d="M0 580C240 248 306 357 545 364S754 357 850 305"/>
+    <path d="M0 585C240 241 306 368 545 371S754 368 850 316"/>
+    <path d="M0 590C240 234 306 379 545 378S754 379 850 327"/>
+    <path d="M0 595C240 227 306 390 545 385S754 390 850 338"/>
+  </g>
+</svg>
+<section class="wrap hero" aria-labelledby="hero-title">
+  <div class="portrait"><img class="hero-photo" src="{{ site.avatar | relative_url }}" alt="Portrait of Yanshang Wang" width="240" height="240"></div>
+  <div class="hero-copy"><p class="eyebrow"><span>Social epidemiology</span> · <span>Health economics</span><span class="topic-break"> · </span><span>Causal inference</span></p>
     <h1 id="hero-title">Yanshang Wang</h1>
-    <p class="role">Research Fellow · <a href="{{ site.subaffiliation_link }}">Faculty of Brain Sciences</a>, <a href="{{ site.affiliation_link }}">UCL</a></p>
+    <p class="role">Research Fellow<span class="role-break"> · </span><a href="{{ site.subaffiliation_link }}">Faculty of Brain Sciences</a>, <a href="{{ site.affiliation_link }}">UCL</a></p>
     <p class="lead">I combine epidemiology and econometrics to study aging, mental health and healthcare use with large-scale health data.</p>
-    <div class="hero-links"><a class="button primary" href="{{ '/publications.html' | relative_url }}?v={{ site.time | date: '%Y%m%d%H%M' }}">Explore publications</a><a class="button" href="{{ site.cv_link | relative_url }}">Download CV</a><a class="button" href="mailto:{{ site.email }}">Email me</a></div>
-    <div class="profile-links" aria-label="Academic profiles"><a href="{{ site.google_scholar }}">Google Scholar</a><a href="{{ site.orcid }}">ORCID</a><a href="{{ site.linkedin }}">LinkedIn</a><a href="{{ site.github_link }}">GitHub</a></div>
+    <div class="hero-links"><a class="button primary" href="{{ '/publications.html' | relative_url }}?v={{ site.time | date: '%Y%m%d%H%M' }}">Explore publications <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a><a class="button" href="{{ site.cv_link | relative_url }}"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg> Download CV</a><a class="email-link" href="mailto:{{ site.email }}"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="5" width="19" height="14" rx="2"/><path d="m3 6 9 7 9-7"/></svg> Email me</a></div>
+    <div class="profile-links" aria-label="Academic profiles"><a href="{{ site.google_scholar }}">Google Scholar<svg class="external" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="{{ site.orcid }}">ORCID<svg class="external" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="{{ site.linkedin }}">LinkedIn<svg class="external" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="{{ site.github_link }}">GitHub<svg class="external" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
   </div>
 </section></div>
 
@@ -19,27 +56,27 @@ layout: home-modern
     <p>At <a href="{{ site.affiliation_link }}">UCL</a>, my research now centres on epidemiology and large-scale real-world health data, including electronic health records and longitudinal cohorts.</p>
     <p>In collaboration with the Heidelberg Institute of Global Health, I bring together data from more than 30 countries to study aging and global health.</p>
   </div>
-  <aside class="focus" aria-label="Research focus"><h3>Current focus</h3><ul><li>Causal inference and population health</li><li>Aging and healthcare services</li><li>Mental health and social epidemiology</li></ul></aside>
+  <aside class="focus" aria-label="Research focus"><h3>Current focus</h3><ul><li><svg class="topic-icon" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="5" cy="16" r="3"/><circle cx="19" cy="16" r="3"/><circle cx="12" cy="5" r="3"/><path d="m7 13 3-5m4 0 3 5M8 16h8"/></svg>Causal inference and population health</li><li><svg class="topic-icon" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><path d="M12 6v6l4 2"/></svg>Aging and healthcare services</li><li><svg class="topic-icon" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12h5l3-8 4 16 3-8h5"/></svg>Mental health and social epidemiology</li></ul></aside>
 </section>
 
 <section class="section tint" id="education"><div class="wrap"><p class="kicker">Education</p><h2>Education and research training</h2>
   <div class="education-grid">
-    <article><span class="education-years">2020–2025</span><h3>Ph.D.</h3><p>Peking University · China Center for Health Development Studies</p></article>
-    <article><span class="education-years">Apr 2024–Apr 2025</span><h3>Visiting Researcher</h3><p>Imperial College London · School of Public Health</p></article>
-    <article><span class="education-years">2016–2020</span><h3>B.A.</h3><p>Tianjin Medical University · School of Public Health</p></article>
+    <article><span class="education-years">2020–2025</span><h3>Ph.D.</h3><p><strong>Peking University</strong> China Center for Health Development Studies</p></article>
+    <article><span class="education-years">Apr 2024–Apr 2025</span><h3>Visiting Researcher</h3><p><strong>Imperial College London</strong> School of Public Health</p></article>
+    <article><span class="education-years">2016–2020</span><h3>B.A.</h3><p><strong>Tianjin Medical University</strong> School of Public Health</p></article>
   </div>
 </div></section>
 
 <section class="section" id="research"><div class="wrap"><p class="kicker">Research</p><h2>Areas of interest</h2>
   <div class="research-grid">
-    <article><span class="rule"></span><h3>Social epidemiology</h3><p>Using electronic health records and longitudinal cohorts to understand mental health, aging and healthcare use across populations.</p></article>
-    <article><span class="rule"></span><h3>Health economics</h3><p>Applying econometrics and causal inference to evaluate health policies and the health and cost consequences of care.</p></article>
+    <article><h3>Social epidemiology</h3><p>Using electronic health records and longitudinal cohorts to understand mental health, aging and healthcare use across populations.</p></article>
+    <article><h3>Health economics</h3><p>Applying econometrics and causal inference to evaluate health policies and the health and cost consequences of care.</p></article>
   </div>
 </div></section>
 
-<section class="wrap section" id="selected-publications"><div class="heading"><div><p class="kicker">Publications</p><h2>Recent publications</h2></div><a class="text-link" href="{{ '/publications.html' | relative_url }}?v={{ site.time | date: '%Y%m%d%H%M' }}">View all publications</a></div>
+<section class="wrap section" id="selected-publications"><div class="heading"><div><p class="kicker">Publications</p><h2>Recent publications</h2></div><a class="text-link" href="{{ '/publications.html' | relative_url }}?v={{ site.time | date: '%Y%m%d%H%M' }}">View all publications <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></div>
   <p class="publication-summary"><strong>As a first or corresponding author,</strong> I have published in journals including <em>Nature Communications</em>, <em>PLOS Medicine</em>, <em>Diabetes Care</em>, <em>International Journal of Epidemiology</em>, <em>American Journal of Epidemiology</em>, and <em>BMC Medicine</em>.</p>
-  <div class="recent">{% for paper in site.data.publications.main limit:3 %}<article class="paper"><div class="paper-meta"><span>{{ paper.year }}</span><span>{{ paper.conference }}</span></div><h3><a href="{{ paper.page }}" rel="noopener" target="_blank">{{ paper.title }}</a></h3><p class="paper-authors">{{ paper.authors }}</p></article>{% endfor %}</div>
+  <div class="recent">{% for paper in site.data.publications.main limit:3 %}<article class="paper"><div class="paper-meta"><span>{{ paper.year }}</span><span>{{ paper.conference }}</span></div><h3><a href="{{ paper.page }}" rel="noopener" target="_blank">{{ paper.title }}<svg class="external" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></h3><p class="paper-authors">{{ paper.authors }}</p></article>{% endfor %}</div>
   <p class="note">Publication records on this site are added after review.</p>
 </section>
 
