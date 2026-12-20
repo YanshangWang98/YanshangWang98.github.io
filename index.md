@@ -184,7 +184,7 @@ layout: home-modern
 </section>
 
 <section class="wrap section experience" id="expertise">
-  <h2><span class="section-no" aria-hidden="true">05</span>Data Resources</h2>
+  <h2><span class="section-no" aria-hidden="true">05</span>Global Research Footprint</h2>
   <div class="atlas" role="group" aria-label="Explore research data by region">
     <div class="atlas-map" aria-hidden="true"></div>
     {% assign regions = "US|UK|Europe|Asia|India|LatAm|Africa" | split: "|" %}
