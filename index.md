@@ -72,7 +72,7 @@ layout: home-modern
 </div></section>
 
 <section class="wrap section" id="methods" aria-labelledby="methods-title">
-  <h2 id="methods-title"><span class="section-no" aria-hidden="true">03</span>Research methods</h2>
+  <h2 id="methods-title"><span class="section-no" aria-hidden="true">03</span>Methodological Expertise</h2>
   <div class="method-grid">
     <article class="method-track">
       <header>
@@ -184,7 +184,7 @@ layout: home-modern
 </section>
 
 <section class="wrap section experience" id="expertise">
-  <h2><span class="section-no" aria-hidden="true">05</span>Research data</h2>
+  <h2><span class="section-no" aria-hidden="true">05</span>Data Resources</h2>
   <div class="atlas" role="group" aria-label="Explore research data by region">
     <div class="atlas-map" aria-hidden="true"></div>
     {% assign regions = "US|UK|Europe|Asia|India|LatAm|Africa" | split: "|" %}
