@@ -28,7 +28,7 @@ h1 { font-size:clamp(3.3rem,6.3vw,5.6rem); letter-spacing:-.055em }
 h2 { font-size:clamp(2rem,3.25vw,2.8rem); margin-bottom:26px }
 h3 { font-size:1.55rem; margin-bottom:12px }
 p { text-wrap:pretty }
-.interior p:not(.publication-summary) { margin-block:1em }
+.interior :where(p:not(.publication-summary)) { margin-block:1em }
 
 /* Shared masthead */
 .topbar { position:sticky; top:0; z-index:10; background:#fff; border-bottom:1px solid var(--line) }
@@ -116,7 +116,7 @@ nav a:hover,.profile-links a:hover,.study h4 a:hover { color:var(--accent) }
 .education-grid p { font-size:1rem; line-height:1.6 }
 
 /* Journal index */
-.study-meta,.project-label { font-size:.89rem; font-weight:600 }
+.study-meta { font-size:.89rem; font-weight:600 }
 .study p:not(.study-meta) { font-size:1rem; line-height:1.6 }
 #selected-publications { border-top:1px solid var(--line) }
 #selected-publications .publication-summary { border:0; background:none; padding:0; max-width:86ch; margin-bottom:28px; line-height:1.55 }
@@ -145,7 +145,7 @@ nav a:hover,.profile-links a:hover,.study h4 a:hover { color:var(--accent) }
 .study h4 { font-size:1.38rem; line-height:1.25; margin:7px 0 10px; text-wrap:pretty }
 .study h4 a { color:var(--ink) }
 .study .external { width:.75em; height:.75em; margin-left:.25em; vertical-align:baseline }
-.study-meta,.project-label { color:var(--accent); line-height:1.45 }
+.study-meta { color:var(--accent); line-height:1.45 }
 
 /* Data, expertise and presentations */
 .experience { border-top:1px solid var(--line); padding-bottom:0 }
@@ -252,13 +252,43 @@ nav a:hover,.profile-links a:hover,.study h4 a:hover { color:var(--accent) }
   .place-africa { --y:70cqw }
 }
 /* Projects */
-.project-page h1 { font-size:clamp(2.4rem,5vw,4.5rem); margin-bottom:36px }
-.project-row { display:grid; grid-template-columns:25% 1fr; gap:5%; padding-block:32px; border-top:1px solid var(--line) }
-.project-row h2 { font-size:clamp(1.65rem,2.45vw,2rem); margin-bottom:12px }
-.interior .project-row p { margin:0; max-width:72ch }
-.project-row .project-label { padding-top:5px }
-.project-group { margin:42px 0 12px }
+nav a[aria-current="page"] { color:var(--accent); text-decoration:underline; text-underline-offset:.44em; text-decoration-color:#b36a3d }
+.project-intro { display:flex; align-items:baseline; justify-content:space-between; flex-wrap:wrap; gap:16px; padding-bottom:32px; margin-bottom:42px; border-bottom:1px solid var(--line) }
+.project-page h1 { font-size:clamp(2.55rem,5.8vw,4.8rem) }
+.project-page h2 { display:flex; gap:16px; align-items:center; font-size:clamp(1.8rem,3.2vw,2.6rem); letter-spacing:-.04em }
+.project-pair { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:24px }
+.project-feature { display:flex; flex-direction:column; border:1px solid var(--line); border-radius:10px; overflow:hidden; --tone:#103f40; --trace:#8bdeca }
+.project-feature + .project-feature { --tone:#203b58; --trace:#aed6f7 }
+.project-feature header { background:var(--tone); color:var(--trace); display:flex; align-items:center; gap:14px; justify-content:space-between; padding:clamp(20px,2.5vw,32px); min-height:188px }
+.project-page .project-feature header p { margin:0 0 10px; font-size:.73rem; font-weight:700; text-transform:uppercase; letter-spacing:.1em }
+.project-feature h3 { margin:0; color:white; font-size:clamp(1.55rem,2.2vw,1.95rem); line-height:1.18 }
+.project-feature svg { width:24%; max-width:120px }
+.project-copy { display:flex; flex-direction:column; flex:1; padding:clamp(20px,2.5vw,32px); gap:16px }
+.project-page .project-copy p { margin:0 }
+.project-copy p:first-child { font:600 1.28rem/1.38 var(--serif); color:var(--ink) }
+.project-copy a { margin-top:auto; padding-top:14px; border-top:1px solid var(--line) }
+#collaborations { margin:clamp(50px,6vw,82px) 0 32px; border-bottom:1px solid var(--line) }
+#collaborations h2 { margin-bottom:10px }
+#collaborations>p { margin:0 0 26px; color:var(--muted) }
+.project-row { display:grid; grid-template-columns:26% 1fr; gap:5%; padding-block:26px; border-top:1px solid var(--line) }
+.project-row h3 { margin-bottom:8px; font-size:clamp(1.33rem,2.2vw,1.65rem); line-height:1.25 }
+.project-page .project-row p { margin:0; max-width:72ch }
+.project-funding { color:var(--muted); font-size:.93rem; line-height:1.45 }
+.project-funding span { display:block }
+.project-funding .education-years { margin-bottom:5px }
 .project-row [lang] { font-size:.95rem; color:var(--muted) }
+@media(max-width:850px) {
+  .project-pair { grid-template-columns:1fr }
+  .project-feature header { min-height:0 }
+  .project-intro { margin-bottom:30px; padding-bottom:22px }
+  .project-funding { display:flex; gap:4px 14px; flex-wrap:wrap }
+}
+@media(max-width:480px) {
+  .project-feature svg { width:19% }
+  .project-feature header { gap:8px }
+  .project-feature h3 { font-size:1.37rem }
+  .project-page h2 { font-size:1.65rem; gap:12px }
+}
 @media(max-width:1040px) {
   .study { gap:14px }
 }
